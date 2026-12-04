@@ -350,24 +350,61 @@ form.partner-form{display:flex;flex-direction:column;gap:10px;padding:0 16px 16p
   </header>
   <main id="main">
     
+<div class="legal-body">  down to its closing  </div>
+  (the block that starts with the "Privacy Policy" heading and ends after the
+  "Contact" email) with the block below. Nothing else in privacy.html changes.
+-->
 <div class="legal-body">
   <h1 style="font-family:'Poppins';font-size:22px;color:var(--navy);">Privacy Policy</h1>
+  <p><i>Last updated: 3 December 2026. This policy covers brandgali.com and the BrandGali app for Android and iPhone.</i></p>
+
   <h2>What we collect</h2>
   <ul>
-    <li><b>Usage information</b>, such as which pages, brands and sales you view, to help us understand what's useful.</li>
-    <li><b>Your email</b>, only if you choose to sign up, so we can sync your follows and, if you opt in, send you sale alerts.</li>
-    <li><b>Follow &amp; notification preferences</b> - which brands you follow and how you'd like to be alerted.</li>
-    <li><b>Location</b>, only if you explicitly tap "Use My Location" for the Near Me feature; this is used only in your own browser and is never stored on our servers.</li>
+    <li><b>Your email</b>, only if you create an account, so your follows stay in sync across the website and the app, and, if you turn email alerts on, to email you sale alerts. Your password is handled by Google Firebase Authentication; BrandGali never sees or stores it.</li>
+    <li><b>Your follows and alert settings</b>: the brands you follow, the categories you want alerts for, and whether you want sale emails.</li>
+    <li><b>An app identifier and a notification identifier</b>. If you use the app without an account, it creates a random anonymous identifier so your follows can be saved. If you allow notifications, your phone gets a notification identifier so we can send you sale alerts. Neither contains your name or contact details.</li>
+    <li><b>Usage information</b>, such as which pages, screens, brands and products you view or tap, what you search for, and which store links you open, to understand what's useful and to improve BrandGali. On the website this uses Google Analytics; in the app it uses PostHog. It's linked to a random or account identifier, never to your email.</li>
+    <li><b>Location</b>, only if you tap "Use My Location" for the Near Me feature on the website. It's used only in your own browser and is never stored on our servers. The app does not access your location.</li>
   </ul>
+
   <h2>What we don't collect</h2>
-  <p>BrandGali does not process payments, so we never see your card details, delivery address, or order history.</p>
+  <p>BrandGali does not sell products or process payments, so we never see your card details, delivery address or order history. Purchases happen on each brand's own website. The app does not access your contacts, photos, camera or microphone.</p>
+
+  <h2>How we use it</h2>
+  <ul>
+    <li>To show you live sales and new arrivals, and to remember the brands you follow.</li>
+    <li>To send you sale alerts: notifications on your phone and, if you turn them on, emails. Only for brands and categories you choose.</li>
+    <li>To understand how BrandGali is used and make it better.</li>
+    <li>To show brands <b>totals only</b>, such as how many people follow them or opened their store from BrandGali. We never share who you are, your email or your follows with any brand, and we never sell your data.</li>
+  </ul>
+
+  <h2>Services we use</h2>
+  <p>Your data is stored and processed by these providers on our behalf, on servers that may be outside Pakistan:</p>
+  <ul>
+    <li><b>Google Firebase</b>: accounts and your follows and alert settings.</li>
+    <li><b>OneSignal</b>: sending notifications and sale emails.</li>
+    <li><b>PostHog</b> (app) and <b>Google Analytics</b> (website): usage statistics.</li>
+    <li><b>Netlify</b>, <b>GitHub</b> and <b>Expo</b>: hosting the website, running our daily sale checks, and delivering app updates.</li>
+  </ul>
+
   <h2>Your choices</h2>
   <ul>
-    <li>Log out of your account any time from the account icon.</li>
-    <li>Unfollow any brand at any time by tapping "Following" again on that brand's card.</li>
-    <li>Block notifications entirely in your browser's site settings.</li>
-    <li>Request deletion of your account/email data by emailing <a href="mailto:info@brandgali.com">info@brandgali.com</a>.</li>
+    <li><b>Unfollow</b> any brand at any time by tapping "Following" again, on the website or in the app.</li>
+    <li><b>Turn off notifications</b> in the app (Account &rarr; Push notifications) or in your phone's settings.</li>
+    <li><b>Turn off sale emails</b> in the app (Account &rarr; Email alerts), on the website (My Account), or with the unsubscribe link in any email.</li>
+    <li><b>Log out</b> any time, on the website from the account icon or in the app from Account.</li>
+    <li><b>Delete your account</b> and its data at any time: in the app (Account &rarr; Delete account) or on our <a href="delete-account.html">Delete Account page</a>. Or email <a href="mailto:info@brandgali.com">info@brandgali.com</a> from your account's email address and we'll do it for you.</li>
   </ul>
+
+  <h2>How long we keep it</h2>
+  <p>We keep your account, follows and settings until you delete them. Deleting your account removes your login, follows, alert settings and email from our systems straight away. Usage statistics are kept in anonymous, aggregated form.</p>
+
+  <h2>Children</h2>
+  <p>BrandGali isn't directed at children under 13, and we don't knowingly collect their information.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this policy, we'll update the date at the top of this page.</p>
+
   <h2>Contact</h2>
   <p><a href="mailto:info@brandgali.com">info@brandgali.com</a></p>
 </div>
