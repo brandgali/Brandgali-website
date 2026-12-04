@@ -19,31 +19,31 @@
 <!-- =====================================================================
    DELETE ACCOUNT PAGE
 
-   Lets a signed-up visitor permanently delete their BrandGali account,
-   themselves, without emailing anyone. Apple and Google both require
-   this for any app that lets people create an account, and Google
-   Play asks for a web link to it - this page's address
-   (https://www.brandgali.com/delete-account.html) is that link.
+   Lets a signed-up person permanently delete their BrandGali account
+   themselves, without emailing anyone. Apple and Google both require this
+   for apps with accounts, and Google Play asks for a web link to it:
+   https://www.brandgali.com/delete-account.html
 
-   HOW IT WORKS:
-   1. The visitor signs in again (Google or email + password). Firebase
-      only allows deleting an account right after a fresh sign-in, so
-      this step is required - it also proves it's really them.
+   HOW IT WORKS
+   1. The person signs in again (Google or email + password). Firebase only
+      allows deleting an account right after a fresh sign-in, so this step
+      is required, and it also proves it's really them.
    2. They type DELETE to confirm.
-   3. Their alert settings are cleared from OneSignal (email removed,
-      follow_* tags removed), then the Firebase account is deleted,
-      then this browser's saved follows are cleared.
+   3. Their follows and alert settings are deleted from Firestore
+      (follows/{uid}, shared with the BrandGali app), their email and any
+      old follow tags are removed from OneSignal, then the Firebase account
+      is deleted and this browser's saved follows are cleared.
 
-   It reuses FIREBASE_CONFIG, getFirebaseAuth() and
-   firebaseErrorMessage() from brands-data.js, so there's nothing to
-   configure here - no keys are copied into this file.
+   It reuses FIREBASE_CONFIG, getFirebaseAuth() and firebaseErrorMessage()
+   from brands-data.js, so there's nothing to configure here.
 
    NOTE: OneSignal keeps an (empty) user record keyed by the email after
-   this runs. To remove that too, delete the user in the OneSignal
-   dashboard (Audience -> Users) if someone asks.
+   this runs. To remove that too, delete the user in the OneSignal dashboard
+   (Audience -> Users) if someone asks.
 ===================================================================== -->
 <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
 
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -105,10 +105,10 @@ input:focus{ outline:2px solid var(--orange); border-color:transparent; }
   <!-- Step 1: sign in again -->
   <div id="stepSignIn">
     <h1>Delete your account</h1>
-    <p class="sub">This permanently deletes your BrandGali account. It removes:</p>
+    <p class="sub">This permanently deletes your BrandGali account, on brandgali.com and in the BrandGali app. It removes:</p>
     <ul class="list">
       <li>Your login (email and password, or Google sign-in)</li>
-      <li>The brands you follow and your sale alerts</li>
+      <li>The brands you follow and your alert settings</li>
       <li>Your email from our alert list</li>
     </ul>
     <p class="sub">First, sign in once more to confirm it's you.</p>
@@ -196,7 +196,7 @@ input:focus{ outline:2px solid var(--orange); border-color:transparent; }
     $('deleteBtn').disabled = $('confirmInput').value.trim().toUpperCase() !== 'DELETE';
   });
 
-  // Best effort: clears this person's alert data in OneSignal. Never blocks
+  // Best effort: clears this person's email and any old follow tags in OneSignal. Never blocks
   // the account deletion - gives up after 8 seconds or if OneSignal is blocked.
   async function clearOneSignalData(email){
     const OneSignal = window.__oneSignalInstance;
@@ -213,6 +213,12 @@ input:focus{ outline:2px solid var(--orange); border-color:transparent; }
     try{ await Promise.race([work, timeout]); }catch(e){}
   }
 
+  // Deletes follows/{uid} (shared with the app). If Firestore isn't loaded, carries on.
+  async function deleteFollows(uid){
+    if(!firebase.firestore) return;
+    await firebase.firestore().collection('follows').doc(uid).delete();
+  }
+
   $('deleteBtn').addEventListener('click', async () => {
     const user = auth.currentUser;
     if(!user){ show('stepSignIn'); return; }
@@ -220,6 +226,7 @@ input:focus{ outline:2px solid var(--orange); border-color:transparent; }
     $('deleteBtn').textContent = 'Deleting...';
     showError('confirmError', '');
     try{
+      await deleteFollows(user.uid);
       await clearOneSignalData(user.email);
       await user.delete();
       try{

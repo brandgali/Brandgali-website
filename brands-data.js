@@ -445,7 +445,8 @@ function accountLoggedInHTML(email){
     <h3>My Account</h3>
     <p class="account-sub">Signed in as <b>${email}</b>. Your follows sync to this email.</p>
     <label class="account-toggle"><input type="checkbox" id="emailAlertsToggle"> Also send sale alerts to my email</label>
-    <button class="btn btn-block" id="accountLogoutBtn" type="button">Log Out</button>`;
+    <button class="btn btn-block" id="accountLogoutBtn" type="button">Log Out</button>
+    <p class="account-sub" style="text-align:center;margin-top:12px"><a href="delete-account.html">Delete my account</a></p>`;
 }
 async function refreshAccountModalUI(errorMsg){
   const body = document.getElementById('accountModalBody');

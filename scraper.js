@@ -808,7 +808,7 @@ async function main(){
         // sale just STARTED (wasn't on sale yesterday) — notify subscribers now.
         // If it was already on sale yesterday too, stay quiet — nobody wants a
         // repeat notification every single day a sale continues.
-        await sendSaleNotification(brand, result.snippet, details.sourceUrl);
+        // await sendSaleNotification(brand, result.snippet, details.sourceUrl); // emails now come from the app's "Send sale alerts" job
       }
     } else {
       const prev = existing[brand.id];
