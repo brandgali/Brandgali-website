@@ -343,7 +343,9 @@ function discountLabel(original, current){
   return pct >= 1 ? `-${pct}%` : null;
 }
 
-function buildProduct({ name, url, image, original, current, currency }){
+const MAX_IMAGES = 5; // photos kept per product (front, back, close-ups…) for the app's gallery
+
+function buildProduct({ name, url, image, images, original, current, currency }){
   // A product is only kept if we genuinely read a name and a link for it.
   // Everything else is optional and simply omitted when missing.
   if(!name || !url) return null;
@@ -359,6 +361,11 @@ function buildProduct({ name, url, image, original, current, currency }){
     currentPrice: formatPrice(current, currency),
     discount: discountLabel(original, current),
   };
+  // Extra photos of the same product, when the store lists more than one. "image" stays the
+  // first photo, so anything that only reads "image" keeps working unchanged.
+  const all = [];
+  [image].concat(images || []).forEach(u => { const h = httpOnly(u); if(h && all.indexOf(h) < 0 && all.length < MAX_IMAGES) all.push(h); });
+  if(all.length > 1) p.images = all;
   return p;
 }
 
@@ -404,13 +411,15 @@ async function productsFromShopify(salePageUrl, currency, opts){
       // Use the cheapest variant that is actually in stock, with ITS compare-at price,
       // not just whichever variant happens to be listed first.
       const variant = inStock.slice().sort((a, b) => parseFloat(a.price) - parseFloat(b.price))[0] || null;
-      const image = Array.isArray(prod.images) && prod.images[0] ? prod.images[0].src : null;
+      const images = Array.isArray(prod.images) ? prod.images.map(im => im && im.src).filter(Boolean) : [];
+      const image = images[0] || null;
       const current = variant ? variant.price : null;
       const original = variant ? variant.compare_at_price : null;
       const p = buildProduct({
         name: prod.title,
         url: prod.handle ? `${origin}/products/${prod.handle}` : null,
         image,
+        images,
         original,
         current,
         currency: 'Rs',
@@ -451,9 +460,11 @@ function productsFromJsonLd(html, pageUrl, currency){
       const offers = Array.isArray(node.offers) ? node.offers[0] : node.offers;
       let url = node.url || (offers && offers.url) || null;
       try{ url = url ? new URL(url, pageUrl).href : null; }catch(e){ url = null; }
-      let image = Array.isArray(node.image) ? node.image[0] : node.image;
-      if(image && typeof image === 'object') image = image.url || image.contentUrl || null;
-      try{ image = image ? new URL(image, pageUrl).href : null; }catch(e){ image = null; }
+      const images = [].concat(node.image || []).map(im => {
+        if(im && typeof im === 'object') im = im.url || im.contentUrl || null;
+        try{ return im ? new URL(im, pageUrl).href : null; }catch(e){ return null; }
+      }).filter(Boolean);
+      const image = images[0] || null;
 
       // highPrice on an AggregateOffer is the dearest VARIANT, not an original price,
       // so it must never be treated as a "was" price. Only an explicit list/strike price counts.
@@ -467,6 +478,7 @@ function productsFromJsonLd(html, pageUrl, currency){
         name: node.name,
         url,
         image,
+        images,
         original: pkr ? original : null,
         current: pkr && offers ? (offers.price || offers.lowPrice) : null, // foreign/unknown currency -> no price shown
         currency: 'Rs',
