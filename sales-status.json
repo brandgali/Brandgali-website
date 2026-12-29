@@ -315,6 +315,20 @@
         ]
       },
       {
+        "name": "READY TO WEAR",
+        "url": "https://www.alkaramstudio.com/products/rtw-shirt-trouser-dupatta-lde227-2-3p26-white",
+        "image": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/LDE227-2-3P26_1.jpg?v=1797411260",
+        "originalPrice": "Rs 12,990",
+        "currentPrice": "Rs 7,794",
+        "discount": "-40%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/LDE227-2-3P26_1.jpg?v=1797411260",
+          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/LDE227-2-3P26_2.jpg?v=1797411260",
+          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/LDE227-2-3P26_3.jpg?v=1797411260",
+          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/LDE227-2-3P26_4.jpg?v=1797411260"
+        ]
+      },
+      {
         "name": "UNSTITCHED",
         "url": "https://www.alkaramstudio.com/products/rts-shirt-trouser-dupatta-v10-maroon",
         "image": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V10-Maroon-1_d4b1a2bd-2266-4395-8c3e-6d2b38185d7e.jpg?v=1795597896",
@@ -343,25 +357,10 @@
           "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V9-Black-4.jpg?v=1795687777",
           "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V9-Black-5.jpg?v=1795687777"
         ]
-      },
-      {
-        "name": "UNSTITCHED",
-        "url": "https://www.alkaramstudio.com/products/rts-shirt-trouser-dupatta-v8-grey",
-        "image": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V8-Grey-1.jpg?v=1795687820",
-        "originalPrice": null,
-        "currentPrice": "Rs 16,990",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V8-Grey-1.jpg?v=1795687820",
-          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V8-Grey-2.jpg?v=1795687820",
-          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V8-Grey-3.jpg?v=1795687820",
-          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V8-Grey-4.jpg?v=1795687820",
-          "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/V8-Grey-5.jpg?v=1795687820"
-        ]
       }
     ],
     "newArrivalsSourceUrl": "https://www.alkaramstudio.com/collections/new-in-women",
-    "checkedAt": "2026-12-28T13:58:29.966Z",
+    "checkedAt": "2026-12-29T13:22:16.396Z",
     "source": "auto",
     "logo": "https://www.alkaramstudio.com/cdn/shop/files/700x105.png?v=1713331800"
   },
@@ -377,18 +376,18 @@
       "sourceUrl": "https://beechtree.pk/collections/sale",
       "products": [
         {
-          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT WITH SHAWL-OBSIDIAN BLOOM (UNSTITCHED)",
-          "url": "https://beechtree.pk/products/bt22602un004115b-black",
-          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004115B_1.jpg?v=1794484174",
+          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-LILAC LOOM (UNSTITCHED)",
+          "url": "https://beechtree.pk/products/bt22602un004003-multi",
+          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004003_1_31a40a28-072e-48de-8f9a-3d311382428d.webp?v=1797836726",
           "originalPrice": "Rs 8,990",
           "currentPrice": "Rs 6,293",
           "discount": "-30%",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004115B_1.jpg?v=1794484174",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004115B_2.jpg?v=1794484173",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004115B_3.jpg?v=1794484173",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004115B_4.jpg?v=1794484173",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004115B_1_1.jpg?v=1794484173"
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004003_1_31a40a28-072e-48de-8f9a-3d311382428d.webp?v=1797836726",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004003_1.webp?v=1796905898",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004003_2.webp?v=1796905898",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004003_2_942eb728-0c0a-4927-89d9-aa563cc2aa58.webp?v=1797837016",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004003_3.webp?v=1797837016"
           ]
         },
         {
@@ -404,33 +403,6 @@
             "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004010_2.webp?v=1796905898",
             "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004010_2_95c36bbe-c971-4726-9d15-7352b569ff93.webp?v=1797837214",
             "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004010_3.webp?v=1797837214"
-          ]
-        },
-        {
-          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-FAUX BLOOM (UNSTITCHED)",
-          "url": "https://beechtree.pk/products/bt22601un004191-multi",
-          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_1.jpg?v=1794471465",
-          "originalPrice": "Rs 6,990",
-          "currentPrice": "Rs 4,194",
-          "discount": "-40%",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_1.jpg?v=1794471465",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_1_1f168322-9367-461d-87ee-365e29be7eff.jpg?v=1794986745",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_2.jpg?v=1794471465",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_2_797b4187-8e9f-4a47-9a55-ce78a7caea0c.jpg?v=1794986745",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_3.jpg?v=1794986745"
-          ]
-        },
-        {
-          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-ROUGH FLORA (UNSTITCHED)",
-          "url": "https://beechtree.pk/products/bt22601un004143-multi",
-          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004143_1.jpg?v=1793714047",
-          "originalPrice": "Rs 6,990",
-          "currentPrice": "Rs 4,194",
-          "discount": "-40%",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004143_1.jpg?v=1793714047",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004143_2.jpg?v=1793714047"
           ]
         },
         {
@@ -464,33 +436,63 @@
           ]
         },
         {
-          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-VERDANT HEM (UNSTITCHED)",
-          "url": "https://beechtree.pk/products/bt22601un004079-multi",
-          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004079_1.jpg?v=1794471243",
-          "originalPrice": "Rs 7,490",
-          "currentPrice": "Rs 4,494",
+          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-OCHRE GOLD (UNSTITCHED)",
+          "url": "https://beechtree.pk/products/bt22601un004101-maroon",
+          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_1.jpg?v=1794985427",
+          "originalPrice": "Rs 5,990",
+          "currentPrice": "Rs 3,594",
           "discount": "-40%",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004079_1.jpg?v=1794471243",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004079_1_57a7b67e-4c48-4ffa-9405-3d293efc3b5c.jpg?v=1794986613",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004079_2.jpg?v=1794471243",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004079_2_a2f02c1f-bfe8-495c-9804-1843d657fb57.jpg?v=1794986613",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004079_3.jpg?v=1794986613"
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_1.jpg?v=1794985427",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_1_7182e332-460b-4d56-b919-f47af6cae42a.jpg?v=1797922727",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_2.jpg?v=1794985427",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_2_dc895200-4f69-421f-ac95-e8dcdf0ab889.jpg?v=1797922729",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_4.jpg?v=1797922730"
           ]
         },
         {
-          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-JASMINE ALLURE (UNSTITCHED)",
-          "url": "https://beechtree.pk/products/bt22602un004044-multi",
-          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004044_1.webp?v=1797422129",
-          "originalPrice": "Rs 6,990",
-          "currentPrice": "Rs 4,194",
+          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-CRIMSON THEORY (UNSTITCHED)",
+          "url": "https://beechtree.pk/products/bt22601un004196-multi",
+          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004196_1.jpg?v=1796207181",
+          "originalPrice": "Rs 5,990",
+          "currentPrice": "Rs 3,594",
           "discount": "-40%",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004044_1.webp?v=1797422129",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004044_1.jpg?v=1796207180",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004044_2.jpg?v=1796207181",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004044_2.webp?v=1797422129",
-            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004044_4.webp?v=1797422127"
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004196_1.jpg?v=1796207181",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004196_1.webp?v=1797422127",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004196_2.jpg?v=1796207180",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004196_2.webp?v=1797422128",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004196_4.webp?v=1797422125"
+          ]
+        },
+        {
+          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-MAJESTIC HEM (UNSTITCHED)",
+          "url": "https://beechtree.pk/products/bt22602un004104-multi",
+          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004104_1.jpg?v=1795691451",
+          "originalPrice": "Rs 6,490",
+          "currentPrice": "Rs 3,894",
+          "discount": "-40%",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004104_1.jpg?v=1795691451",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004104_1_4c4ab2fd-cb9c-463f-9798-88265e047f47.jpg?v=1796809706",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004104_2.jpg?v=1795691451",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004104_2_33dabbca-e301-4c22-b194-144a12a76805.jpg?v=1796809706",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004104_3.jpg?v=1796809706"
+          ]
+        },
+        {
+          "name": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-MAGICIAN’S SPELL (UNSTITCHED)",
+          "url": "https://beechtree.pk/products/bt22602un004007-multi",
+          "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004007_1.webp?v=1796905897",
+          "originalPrice": "Rs 8,990",
+          "currentPrice": "Rs 6,293",
+          "discount": "-30%",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004007_1.webp?v=1796905897",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004007_1_d1080a5a-eb44-4e46-ab44-72fc3ddb0e89.webp?v=1797836724",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004007_2.webp?v=1796905897",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004007_2_34378f51-8275-4534-a4d0-63751bfc66d7.webp?v=1797837131",
+            "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22602UN004007_3.webp?v=1797837131"
           ]
         }
       ],
@@ -648,18 +650,18 @@
       },
       {
         "name": "SCARF",
-        "url": "https://beechtree.pk/products/bt1260001ac4524a-multi",
-        "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4524A_1.jpg?v=1782282599",
-        "originalPrice": "Rs 1,690",
-        "currentPrice": "Rs 1,352",
-        "discount": "-20%"
-      },
-      {
-        "name": "SCARF",
         "url": "https://beechtree.pk/products/bt1260001ac4534a-multi",
         "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4534A_1.jpg?v=1782282423",
         "originalPrice": "Rs 1,490",
         "currentPrice": "Rs 1,192",
+        "discount": "-20%"
+      },
+      {
+        "name": "SCARF",
+        "url": "https://beechtree.pk/products/bt1260001ac4524a-multi",
+        "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4524A_1.jpg?v=1782282599",
+        "originalPrice": "Rs 1,690",
+        "currentPrice": "Rs 1,352",
         "discount": "-20%"
       },
       {
@@ -673,14 +675,6 @@
           "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4503B_1_18cf5a05-d106-41c8-992a-2cb777194e0a.jpg?v=1786982037",
           "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4503B_2.jpg?v=1786982038"
         ]
-      },
-      {
-        "name": "SCARF",
-        "url": "https://beechtree.pk/products/bt1260001ac4530a-orange",
-        "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4530A_1.jpg?v=1782282502",
-        "originalPrice": "Rs 1,490",
-        "currentPrice": "Rs 1,192",
-        "discount": "-20%"
       },
       {
         "name": "BEIGE OVERSIZED TEXTURED CARDIGAN",
@@ -699,6 +693,14 @@
       },
       {
         "name": "SCARF",
+        "url": "https://beechtree.pk/products/bt1260001ac4530a-orange",
+        "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4530A_1.jpg?v=1782282502",
+        "originalPrice": "Rs 1,490",
+        "currentPrice": "Rs 1,192",
+        "discount": "-20%"
+      },
+      {
+        "name": "SCARF",
         "url": "https://beechtree.pk/products/bt1260001ac4529a-grey",
         "image": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT1260001AC4529A_1.jpg?v=1782282525",
         "originalPrice": "Rs 1,490",
@@ -707,7 +709,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://beechtree.pk/collections/new-in",
-    "checkedAt": "2026-12-28T13:58:31.821Z",
+    "checkedAt": "2026-12-29T13:22:18.146Z",
     "source": "auto",
     "logo": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/logo_UHD_60474f28-144e-4cbd-9151-c7a78f8cbd1b.png?v=1636350495"
   },
@@ -722,6 +724,20 @@
       "headline": "50% off",
       "sourceUrl": "https://charcoal.com.pk/collections/flash-sale",
       "products": [
+        {
+          "name": "CORDUROY COLLAR FULL SLEEVE JACKET BLACK",
+          "url": "https://charcoal.com.pk/products/corduroy-collar-full-sleeve-jacket-black",
+          "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC08361.jpg?v=1753337113",
+          "originalPrice": "Rs 11,995",
+          "currentPrice": "Rs 4,198",
+          "discount": "-65%",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC08361.jpg?v=1753337113",
+            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC08364.jpg?v=1753337113",
+            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC08363.jpg?v=1753337114",
+            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC083633.jpg?v=1753337114"
+          ]
+        },
         {
           "name": "CORDUROY COLLAR FULL SLEEVE JACKET NAVY",
           "url": "https://charcoal.com.pk/products/corduroy-collar-full-sleeve-jacket-navy",
@@ -818,21 +834,6 @@
           "images": [
             "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01761.webp?v=1741598942",
             "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01776.webp?v=1741598942"
-          ]
-        },
-        {
-          "name": "BLENDED KURTA PAJAMA - PREMIUM COLLECTION LIGHT MOCHA",
-          "url": "https://charcoal.com.pk/products/blended-kurta-pajama-premium-collection-light-mocha",
-          "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00126.jpg?v=1741343113",
-          "originalPrice": "Rs 9,995",
-          "currentPrice": "Rs 4,998",
-          "discount": "-50%",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00126.jpg?v=1741343113",
-            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00127_f0fe8d95-b5a9-42be-9314-c0703e71e663.jpg?v=1741343113",
-            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00128_9fb425e9-4997-4f9c-8849-47d55a054b74.jpg?v=1741343113",
-            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00134_6af93826-d53f-4c3e-b735-5df2de36292e.jpg?v=1741343113",
-            "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00135.jpg?v=1741343113"
           ]
         }
       ],
@@ -935,6 +936,21 @@
     "newArrival": true,
     "newArrivals": [
       {
+        "name": "CLASSIC KNITTED TURTLENECK SWEATER BLACK",
+        "url": "https://charcoal.com.pk/products/classic-knitted-turtleneck-sweater-black-1",
+        "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC0055001.webp?v=1798545330",
+        "originalPrice": "Rs 8,595",
+        "currentPrice": "Rs 6,446",
+        "discount": "-25%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC0055001.webp?v=1798545330",
+          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC005501_57227a93-723f-4127-ab9e-f051dcf13ded.webp?v=1798545330",
+          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00550_8c9dc645-19fe-4d87-87ac-541c6d1a8a1e.webp?v=1798541696",
+          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC005566.webp?v=1798541696",
+          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC005500.webp?v=1798541696"
+        ]
+      },
+      {
         "name": "JEANS RELAX FIT RINSE BLACK",
         "url": "https://charcoal.com.pk/products/jeans-relax-fit-rinse-black",
         "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00978.webp?v=1798007590",
@@ -1031,24 +1047,10 @@
           "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04075.webp?v=1797943854",
           "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04086.webp?v=1797943854"
         ]
-      },
-      {
-        "name": "DRESS PANT OLIVE GREY",
-        "url": "https://charcoal.com.pk/products/dress-pant-olive-grey",
-        "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05271_83ca3b2e-ee97-4d66-b107-92e551077067.webp?v=1797942688",
-        "originalPrice": "Rs 10,495",
-        "currentPrice": "Rs 8,396",
-        "discount": "-20%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05271_83ca3b2e-ee97-4d66-b107-92e551077067.webp?v=1797942688",
-          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05281_31e0fd34-1867-4524-8e75-24c3693bc70c.webp?v=1797942688",
-          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05292.webp?v=1797942688",
-          "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05302.webp?v=1797942688"
-        ]
       }
     ],
     "newArrivalsSourceUrl": "https://charcoal.com.pk/collections/new-arrival",
-    "checkedAt": "2026-12-28T13:58:34.171Z",
+    "checkedAt": "2026-12-29T13:22:19.998Z",
     "source": "auto",
     "logo": "https://charcoal.com.pk/cdn/shop/files/Charcoal-logo-black-1200.png?v=1792255416&width=600"
   },
@@ -1076,7 +1078,7 @@
     "newArrival": false,
     "newArrivals": [],
     "newArrivalsSourceUrl": "https://generation.com.pk/collections/all",
-    "checkedAt": "2026-12-28T13:58:39.580Z",
+    "checkedAt": "2026-12-29T13:22:24.928Z",
     "source": "auto",
     "logo": "https://generation.com.pk/cdn/shop/files/center_for_image_svg.svg?v=1780664112&width=500"
   },
@@ -1084,6 +1086,21 @@
     "status": null,
     "live": null,
     "products": [
+      {
+        "name": "1 Piece Printed Lawn Shirt",
+        "url": "https://www.gulahmedshop.com/products/1-piece-printed-lawn-shirt-sl-62002",
+        "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62002-Front.jpg?v=1769496525",
+        "originalPrice": "Rs 1,849",
+        "currentPrice": "Rs 1,110",
+        "discount": "-40%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62002-Front.jpg?v=1769496525",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62002-Close.jpg?v=1769496567",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62002-Side.jpg?v=1769496567",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62002-Back.jpg?v=1769496567",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62002-Front-White.jpg?v=1769496525"
+        ]
+      },
       {
         "name": "1 Piece Printed Lawn Shirt",
         "url": "https://www.gulahmedshop.com/products/1-piece-printed-lawn-shirt-sl-62027",
@@ -1097,6 +1114,21 @@
           "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62027-Close.jpg?v=1769496529",
           "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62027-Side.jpg?v=1769496529",
           "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Gulahmed-SL-62027-Side-1.jpg?v=1769496529"
+        ]
+      },
+      {
+        "name": "1 Piece Printed Linen Shirt",
+        "url": "https://www.gulahmedshop.com/products/1-piece-printed-linen-shirt-sv-52001",
+        "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Linen-Shirt-Gulahmed-SV-52001-Front_d08a70a1-76c6-4ec5-8bc2-0b41c0f29ee6.jpg?v=1774870235",
+        "originalPrice": "Rs 1,890",
+        "currentPrice": "Rs 1,134",
+        "discount": "-40%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Linen-Shirt-Gulahmed-SV-52001-Front_d08a70a1-76c6-4ec5-8bc2-0b41c0f29ee6.jpg?v=1774870235",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Linen-Shirt-Gulahmed-SV-52001-Close.jpg?v=1774870235",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Linen-Shirt-Gulahmed-SV-52001-Side.jpg?v=1774870235",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Linen-Shirt-Gulahmed-SV-52001-Back.jpg?v=1774870235",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Linen-Shirt-Gulahmed-SV-52001-Close-1.jpg?v=1774870235"
         ]
       },
       {
@@ -1145,6 +1177,21 @@
         ]
       },
       {
+        "name": "2 Piece Cotail Unstitched Suit",
+        "url": "https://www.gulahmedshop.com/products/2pc-cotail-unstitched-suit-wnst-32049",
+        "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/2PieceCotailUnstitchedSuitWNST-32049.jpg?v=1774509008",
+        "originalPrice": "Rs 4,719",
+        "currentPrice": "Rs 2,360",
+        "discount": "-50%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/2PieceCotailUnstitchedSuitWNST-32049.jpg?v=1774509008",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/frt6789iokjnbvcfgtyui_3.jpg?v=1774509008",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/frt6789iokjnbvcfgtyui_4.jpg?v=1774509008",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/frt6789iokjnbvcfgtyui_5.jpg?v=1774509008",
+          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/frt6789iokjnbvcfgtyui_1.jpg?v=1774509008"
+        ]
+      },
+      {
         "name": "2 Piece Embroidered Khaddar Suit",
         "url": "https://www.gulahmedshop.com/products/2-piece-embroidered-khaddar-suit-tk-52010",
         "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52010-Front-1.jpg?v=1789036629",
@@ -1157,51 +1204,6 @@
           "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52010-Side.jpg?v=1789036629",
           "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52010-Bottom.jpg?v=1789036629",
           "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52010-Close-1.jpg?v=1789036629"
-        ]
-      },
-      {
-        "name": "2 Piece Embroidered Khaddar Suit",
-        "url": "https://www.gulahmedshop.com/products/2-piece-embroidered-khaddar-suit-tk-52013",
-        "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52013-Front-1.jpg?v=1789036507",
-        "originalPrice": "Rs 6,990",
-        "currentPrice": "Rs 4,893",
-        "discount": "-30%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52013-Front-1.jpg?v=1789036507",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52013-Close.jpg?v=1789036507",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52013-Front-2.jpg?v=1789036506",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52013-Side.jpg?v=1789036507",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Embroidered-Khaddar-Shirt-Embroidered-Trouser-Gulahmed-TK-52013-Bottom.jpg?v=1789036507"
-        ]
-      },
-      {
-        "name": "2 Piece Gold Printed Lawn Suit",
-        "url": "https://www.gulahmedshop.com/products/2-piece-gold-printed-lawn-suit-tl-62018",
-        "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Printed-Trouser-Gulahmed-TL-62018-Front.jpg?v=1775041534",
-        "originalPrice": "Rs 3,990",
-        "currentPrice": "Rs 2,394",
-        "discount": "-40%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Printed-Trouser-Gulahmed-TL-62018-Front.jpg?v=1775041534",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Printed-Trouser-Gulahmed-TL-62018-Close.jpg?v=1775041550",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Printed-Trouser-Gulahmed-TL-62018-Side.jpg?v=1775041550",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Printed-Trouser-Gulahmed-TL-62018-Back.jpg?v=1775041550",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Shirt-Printed-Trouser-Gulahmed-TL-62018-Bottom.jpg?v=1775041550"
-        ]
-      },
-      {
-        "name": "2 Piece Jacquard Suit",
-        "url": "https://www.gulahmedshop.com/products/2-piece-jacquard-suit-jt-52001",
-        "image": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Jacquard-Shirt-Jacquard-Trouser-Gulahmed-JT-52001-Front.jpg?v=1769491399",
-        "originalPrice": "Rs 4,990",
-        "currentPrice": "Rs 2,994",
-        "discount": "-40%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Jacquard-Shirt-Jacquard-Trouser-Gulahmed-JT-52001-Front.jpg?v=1769491399",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Jacquard-Shirt-Jacquard-Trouser-Gulahmed-JT-52001-Close.jpg?v=1769491508",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Jacquard-Shirt-Jacquard-Trouser-Gulahmed-JT-52001-Side.jpg?v=1769491508",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Jacquard-Shirt-Jacquard-Trouser-Gulahmed-JT-52001-Back.jpg?v=1769491508",
-          "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Jacquard-Shirt-Jacquard-Trouser-Gulahmed-JT-52001-Bottom.jpg?v=1769491508"
         ]
       }
     ],
@@ -1330,7 +1332,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.gulahmedshop.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:58:41.892Z",
+    "checkedAt": "2026-12-29T13:22:26.773Z",
     "source": "auto",
     "logo": "https://www.gulahmedshop.com/cdn/shop/files/Ideas_by_Gul_Ahmed_logo_702e259d-7a37-4625-a329-9c101d253711.png?crop=center&height=32&v=1782797528&width=32"
   },
@@ -1467,7 +1469,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.junaidjamshed.com/collections/new-in-shawls",
-    "checkedAt": "2026-12-28T13:58:43.631Z",
+    "checkedAt": "2026-12-29T13:22:28.475Z",
     "source": "auto",
     "logo": "https://www.junaidjamshed.com/cdn/shop/files/logo_black_-_wania_saleem.svg?v=1765460151&width=500"
   },
@@ -1849,7 +1851,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.mariab.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:58:46.168Z",
+    "checkedAt": "2026-12-29T13:22:30.867Z",
     "source": "auto",
     "logo": "https://www.mariab.pk/cdn/shop/files/logo-black.jpg?v=1704873697&width=500"
   },
@@ -2055,7 +2057,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://beoneshopone.com/collections/men-new-arrivals-all",
-    "checkedAt": "2026-12-28T13:58:49.381Z",
+    "checkedAt": "2026-12-29T13:22:33.713Z",
     "source": "auto",
     "logo": "https://cdn.shopify.com/s/files/1/0572/7263/1447/files/Frame_35.svg?crop=center&height=32&v=1793555517&width=32"
   },
@@ -2139,6 +2141,14 @@
         ]
       },
       {
+        "name": "Abaya - 5067",
+        "url": "https://zellbury.com/products/abaya-wmw25067",
+        "image": null,
+        "originalPrice": null,
+        "currentPrice": "Rs 3,490",
+        "discount": null
+      },
+      {
         "name": "Abaya - 5069",
         "url": "https://zellbury.com/products/abaya-wmw25069",
         "image": "https://cdn.shopify.com/s/files/1/0595/3260/7535/files/WMW25069_-_4.png?v=1793968296",
@@ -2167,21 +2177,22 @@
           "https://cdn.shopify.com/s/files/1/0595/3260/7535/files/WMW25070_-_3.png?v=1793968297",
           "https://cdn.shopify.com/s/files/1/0595/3260/7535/files/WMW25070_-_1.png?v=1793968296"
         ]
-      },
-      {
-        "name": "Abaya - 5071",
-        "url": "https://zellbury.com/products/abaya-wmw25071",
-        "image": null,
-        "originalPrice": null,
-        "currentPrice": "Rs 2,490",
-        "discount": null
       }
     ],
     "productsSourceUrl": "https://zellbury.com/collections/all",
-    "newArrival": false,
-    "newArrivals": [],
+    "newArrival": true,
+    "newArrivals": [
+      {
+        "name": "Abaya - 5067",
+        "url": "https://zellbury.com/products/abaya-wmw25067",
+        "image": null,
+        "originalPrice": null,
+        "currentPrice": "Rs 3,490",
+        "discount": null
+      }
+    ],
     "newArrivalsSourceUrl": "https://zellbury.com/collections/all",
-    "checkedAt": "2026-12-28T13:58:51.579Z",
+    "checkedAt": "2026-12-29T13:22:35.174Z",
     "source": "auto",
     "logo": "https://zellbury.com/cdn/shop/files/zellbury_logo_white_2.png?v=1776142797&width=500"
   },
@@ -2564,7 +2575,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://beige.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:58:53.269Z",
+    "checkedAt": "2026-12-29T13:22:36.680Z",
     "source": "auto",
     "logo": "https://beige.pk/cdn/shop/files/Favicon.png?v=1773134343&width=600"
   },
@@ -2717,7 +2728,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://breakout.com.pk/collections/new-in",
-    "checkedAt": "2026-12-28T13:58:55.497Z",
+    "checkedAt": "2026-12-29T13:22:38.427Z",
     "source": "auto",
     "logo": "https://www.breakout.com.pk/cdn/shop/files/bkt_a4eb0eec-b705-4158-9d7f-19f75972835e.png?v=1737016765"
   },
@@ -3061,7 +3072,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://houseofcharizma.com/collections/new-arrivals-pret",
-    "checkedAt": "2026-12-28T13:58:59.330Z",
+    "checkedAt": "2026-12-29T13:22:42.571Z",
     "source": "auto",
     "logo": "https://houseofcharizma.com/cdn/shop/files/Untitled_design_10.svg?v=1714373826&width=500"
   },
@@ -3435,7 +3446,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://divinelycrafted.org/collections/new-in",
-    "checkedAt": "2026-12-28T13:59:01.259Z",
+    "checkedAt": "2026-12-29T13:22:44.363Z",
     "source": "auto",
     "logo": "https://divinelycrafted.org/cdn/shop/files/DIVINELY_CRAFTED_LOGO_5d5a088d-e961-4f5e-9928-b57004e4fa47.png?v=1791806021&width=500"
   },
@@ -3821,7 +3832,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://drappy.pk/collections/new-in",
-    "checkedAt": "2026-12-28T13:59:03.596Z",
+    "checkedAt": "2026-12-29T13:22:46.391Z",
     "source": "auto",
     "logo": "https://drappy.pk/cdn/shop/files/Drappy-LOGO-email-sig.avif?v=1775817454&width=200"
   },
@@ -3939,18 +3950,18 @@
           ]
         },
         {
-          "name": "Olive Ascot Suede Jacket",
-          "url": "https://fittedshop.com/products/olive-ascot-suede-jacket",
-          "image": "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/11c_5fd0dec1-7e98-4518-8beb-36beba4f8000.jpg?v=1796581206",
-          "originalPrice": "Rs 8,990",
-          "currentPrice": "Rs 5,990",
-          "discount": "-33%",
+          "name": "Green & Tofu Striped Zip-Up",
+          "url": "https://fittedshop.com/products/green-tofu-striped-zip-up",
+          "image": "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/3e_72e88f44-5037-47b2-99c4-457e0173bfcc.jpg?v=1798451306",
+          "originalPrice": "Rs 5,490",
+          "currentPrice": "Rs 4,490",
+          "discount": "-18%",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/11c_5fd0dec1-7e98-4518-8beb-36beba4f8000.jpg?v=1796581206",
-            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/11_b9b3caf7-955e-4432-9678-8c8bb6f12323.jpg?v=1796581205",
-            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/11a_0cb08987-58d3-4ff3-a4f6-7703b88d4732.jpg?v=1796581205",
-            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/11d_27d9d3b6-efaa-4d6e-9bd9-c385b31a484e.jpg?v=1796581205",
-            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/11b_b843e9e1-99b4-4808-8b11-c4ab1065d8ac.jpg?v=1796581205"
+            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/3e_72e88f44-5037-47b2-99c4-457e0173bfcc.jpg?v=1798451306",
+            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/3c_3fc2df22-67a8-4c70-9760-b3ae78e5a577.jpg?v=1798451306",
+            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/3b_999a701d-d293-4e02-917c-4990a93c69e6.jpg?v=1798451306",
+            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/3_0d557285-8d62-40cf-a64c-a0025db29f47.jpg?v=1798451306",
+            "https://cdn.shopify.com/s/files/1/0785/2625/1296/files/3a_c13728e6-da3d-4714-8f05-45010935fd30.jpg?v=1798451306"
           ]
         }
       ],
@@ -4194,7 +4205,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://fittedshop.com/collections/all",
-    "checkedAt": "2026-12-28T13:59:05.723Z",
+    "checkedAt": "2026-12-29T13:22:48.198Z",
     "source": "auto",
     "logo": "https://fittedshop.com/cdn/shop/files/logo2_32x32.png?v=1694281521"
   },
@@ -4455,7 +4466,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://imhaut.com/collections/new-arrival",
-    "checkedAt": "2026-12-28T13:59:08.440Z",
+    "checkedAt": "2026-12-29T13:22:50.373Z",
     "source": "auto",
     "logo": "https://imhaut.com/cdn/shop/files/logo_1_png_0e7fcf23-c5df-4740-b35b-62eaf4635e94_1080x.png?v=1698237720"
   },
@@ -4681,7 +4692,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://ivarclothing.com/collections/new-arrival",
-    "checkedAt": "2026-12-28T13:59:10.276Z",
+    "checkedAt": "2026-12-29T13:22:51.915Z",
     "source": "auto",
     "logo": "https://ivarclothing.com/cdn/shop/files/Ivar_New_Logo_No_Backafwer.png?v=1766574246&width=500"
   },
@@ -4926,7 +4937,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://kijiretail.com/collections/new-arrivals-1",
-    "checkedAt": "2026-12-28T13:59:14.367Z",
+    "checkedAt": "2026-12-29T13:22:56.163Z",
     "source": "auto",
     "logo": "https://kijiretail.com/cdn/shop/files/logo_104x.png?v=1727249263"
   },
@@ -5004,8 +5015,8 @@
         "url": "https://www.kottonfruit.com/products/apex-brown-utility-zipper-polo-t-shirt-minor-fault",
         "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/2__jpg.jpg?v=1775046154",
         "originalPrice": "Rs 4,590",
-        "currentPrice": "Rs 1,490",
-        "discount": "-68%",
+        "currentPrice": "Rs 1,190",
+        "discount": "-74%",
         "images": [
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/2__jpg.jpg?v=1775046154",
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/1.jpg_4.jpg?v=1775046154",
@@ -5033,8 +5044,8 @@
         "url": "https://www.kottonfruit.com/products/apex-utility-zipper-polo-t-shirt-minor-fault",
         "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/ChatGPT_Image_Jan_26_2026_06_05_13_PM_68e38eb1-1367-455a-b65f-fd077ebf8cdf.png?v=1771586683",
         "originalPrice": "Rs 4,590",
-        "currentPrice": "Rs 1,490",
-        "discount": "-68%",
+        "currentPrice": "Rs 1,190",
+        "discount": "-74%",
         "images": [
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/ChatGPT_Image_Jan_26_2026_06_05_13_PM_68e38eb1-1367-455a-b65f-fd077ebf8cdf.png?v=1771586683",
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/ChatGPT_Image_Jan_26_2026_06_05_13_PM.png?v=1771586683",
@@ -5048,8 +5059,8 @@
         "url": "https://www.kottonfruit.com/products/arcline-oversized-t-shirt-minor-fault",
         "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/sdsd_0004_ChatGPT_Image_Feb_25_2026_02_35_24_PM_jpg_f7d4146b-03cf-418b-9f1f-d23cef86a2bd.jpg?v=1772016851",
         "originalPrice": "Rs 3,590",
-        "currentPrice": "Rs 1,490",
-        "discount": "-58%",
+        "currentPrice": "Rs 1,190",
+        "discount": "-67%",
         "images": [
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/sdsd_0004_ChatGPT_Image_Feb_25_2026_02_35_24_PM_jpg_f7d4146b-03cf-418b-9f1f-d23cef86a2bd.jpg?v=1772016851",
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/sdsd_0004_ChatGPT_Image_Feb_25_2026_02_35_24_PM_jpg_2b2ecc81-06ed-4020-9bf1-66f687969152.jpg?v=1772016851",
@@ -5106,80 +5117,83 @@
         ]
       },
       {
-        "name": "VENOM BURGUNDY CROCODILE LEATHER JACKET",
-        "url": "https://www.kottonfruit.com/products/croc-venom-leather-jacket",
-        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/BurgundyCrocodileJacketwithWhiteTee.png?v=1793435319",
-        "originalPrice": "Rs 14,990",
-        "currentPrice": "Rs 7,990",
-        "discount": "-47%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/BurgundyCrocodileJacketwithWhiteTee.png?v=1793435319",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Burgundycrocodilejacketproductclose-up.png?v=1793435372",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/ConfidentFront-FacingBurgundyJacketPortrait.png?v=1793435319"
-        ]
-      },
-      {
-        "name": "TIMELESS WASHED DENIM HOODIE",
-        "url": "https://www.kottonfruit.com/products/timeless-washed-denim-hoodie",
-        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/washeddenimhoodie_5.jpg?v=1796036004",
-        "originalPrice": "Rs 9,590",
-        "currentPrice": "Rs 4,990",
+        "name": "BUNDLE OF 2 LEATHER JACKETS",
+        "url": "https://www.kottonfruit.com/products/bundle-of-leather-jackets",
+        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_1_jpg.jpg?v=1798529759",
+        "originalPrice": "Rs 22,990",
+        "currentPrice": "Rs 11,990",
         "discount": "-48%",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/washeddenimhoodie_5.jpg?v=1796036004",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/washeddenimhoodie.jpg?v=1796036064",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/washeddenimhoodie_1.jpg?v=1796036004",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/washeddenimhoodie_2.jpg?v=1796036004",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/washeddenimhoodie_4.jpg?v=1796036005"
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_1_jpg.jpg?v=1798529759",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Man_posing_in_leather_jacket_2K_20261012204757_5f4ffed0-deba-4c3c-b1d9-616060940c44.jpg?v=1791879732",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Man_posing_with_back_turned_2K_20261012204746.jpg?v=1791971133",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Relaxedburgundybombercollarpose_9956c0ee-b093-4147-ab1e-53b9398a3dfe.png?v=1797416912",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Texturedburgundybomberjacketportrait.png?v=1797416912"
         ]
       },
       {
-        "name": "BLUE STONEWASH DENIM JACKET",
-        "url": "https://www.kottonfruit.com/products/blue-stonewash-denim-jacket",
-        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/denimjacket.jpg?v=1796031067",
-        "originalPrice": "Rs 9,590",
-        "currentPrice": "Rs 4,990",
-        "discount": "-48%",
+        "name": "BUNDLE OF 2 LEATHER JACKETS - CLASSIC & CROCODILE DUO",
+        "url": "https://www.kottonfruit.com/products/bundle-of-2-leather-jackets-classic-crocodile-duo",
+        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_9_jpg.jpg?v=1798530002",
+        "originalPrice": "Rs 22,990",
+        "currentPrice": "Rs 12,490",
+        "discount": "-46%",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/denimjacket.jpg?v=1796031067",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/denim_jacket_3.jpg?v=1796031067",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/denim_jacket_2.jpg?v=1796035782",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/denim_jacket_1.jpg?v=1796031067",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/denim_jacket.jpg?v=1796031067"
-        ]
-      },
-      {
-        "name": "GRAPHITE ACID WASH DENIM JACKET",
-        "url": "https://www.kottonfruit.com/products/graphite-acid-wash-denim-jacket",
-        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/acid_wash_denim_7.jpg?v=1797416692",
-        "originalPrice": "Rs 9,590",
-        "currentPrice": "Rs 4,990",
-        "discount": "-48%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/acid_wash_denim_7.jpg?v=1797416692",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/acid_wash_denim_5.jpg?v=1797416692",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/acid_wash_denim_3.jpg?v=1797416692",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/acid_wash_denim_4.jpg?v=1797416692",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/acid_wash_denim_5_1.jpg?v=1797416692"
-        ]
-      },
-      {
-        "name": "NOIR CROCODILE TEXTURED LEATHER JACKET",
-        "url": "https://www.kottonfruit.com/products/noir-croc-leather-jacket-coming-soon",
-        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Front-facingmodelholdingblackleatherlapels.png?v=1793435864",
-        "originalPrice": "Rs 14,990",
-        "currentPrice": "Rs 7,990",
-        "discount": "-47%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Front-facingmodelholdingblackleatherlapels.png?v=1793435864",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Blackcrocodile-texturedjacketclose-up.png?v=1793435865",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_9_jpg.jpg?v=1798530002",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Richblackcrocodile-embossedjacket.png?v=1793435865",
           "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Front-facingmodelincrocodile-embossedjacket.png?v=1793435865",
-          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Richblackcrocodile-embossedjacket.png?v=1793435865"
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Relaxedburgundybombercollarpose_9956c0ee-b093-4147-ab1e-53b9398a3dfe.png?v=1797416912",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/Front-facingmodelholdingblackleatherlapels.png?v=1793435864"
+        ]
+      },
+      {
+        "name": "BUNDLE OF 2 ESSENTIAL HOODIES",
+        "url": "https://www.kottonfruit.com/products/bundle-of-2-essential-hoodies",
+        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_5_jpg.jpg?v=1798529759",
+        "originalPrice": "Rs 7,990",
+        "currentPrice": "Rs 4,990",
+        "discount": "-38%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_5_jpg.jpg?v=1798529759",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/white_hoodie_5__jpg.jpg?v=1791295621",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/white_hoodie_2__jpg.jpg?v=1791295620",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/white_hoodie_1__jpg.jpg?v=1791295621",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/black_hoodie_4__jpg.jpg?v=1791295698"
+        ]
+      },
+      {
+        "name": "BUNDLE OF 2 HOODIES - FUR & ZIPPER DUO",
+        "url": "https://www.kottonfruit.com/products/bundle-of-2-hoodies-fur-zipper-duo",
+        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_3_jpg.jpg?v=1798529760",
+        "originalPrice": "Rs 8,990",
+        "currentPrice": "Rs 6,490",
+        "discount": "-28%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_3_jpg.jpg?v=1798529760",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/white_hoodie.jpg?v=1794306290",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/grey_hoodie_1.jpg?v=1794386136",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/grey_hoodie_4.jpg?v=1794570897",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/white_hoodie_df18f1af-0d91-4aab-80c9-0f352815cd9b.png?v=1794306380"
+        ]
+      },
+      {
+        "name": "BUNDLE OF 2 VARSITY JACKETS",
+        "url": "https://www.kottonfruit.com/products/bundle-of-2-varsity-jacket",
+        "image": "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_4_jpg.jpg?v=1798529759",
+        "originalPrice": "Rs 9,980",
+        "currentPrice": "Rs 7,990",
+        "discount": "-20%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/bundle_4_jpg.jpg?v=1798529759",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/brown_jacket.jpg?v=1793355442",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/black_jacket.jpg?v=1791281875",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/brown_jacket_1.jpg?v=1793355403",
+          "https://cdn.shopify.com/s/files/1/0450/4331/8939/files/blackjacket_3.jpg?v=1791203405"
         ]
       }
     ],
     "newArrivalsSourceUrl": "https://www.kottonfruit.com/collections/new-in",
-    "checkedAt": "2026-12-28T13:59:16.054Z",
+    "checkedAt": "2026-12-29T13:22:57.676Z",
     "source": "auto",
     "logo": "https://www.kottonfruit.com/cdn/shop/files/fabicon.png?crop=center&height=32&v=1714390339&width=32"
   },
@@ -5411,7 +5425,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://lakhanyonline.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:59:18.244Z",
+    "checkedAt": "2026-12-29T13:22:59.287Z",
     "source": "auto",
     "logo": "https://lakhanyonline.com/cdn/shop/files/Lakhani-White-150x150.png?crop=center&height=32&v=1675936461&width=32"
   },
@@ -5426,6 +5440,21 @@
       "headline": "50% Off",
       "sourceUrl": "https://www.limelight.pk/collections/sale",
       "products": [
+        {
+          "name": "Crew-Neck Sweater",
+          "url": "https://www.limelight.pk/products/r153701-fre-227",
+          "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_1.jpg?v=1797847532",
+          "originalPrice": "Rs 6,990",
+          "currentPrice": "Rs 3,495",
+          "discount": "-50%",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_1.jpg?v=1797847532",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_2.jpg?v=1797847531",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_3.jpg?v=1797847531",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_5.jpg?v=1797847532",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_6.jpg?v=1797847531"
+          ]
+        },
         {
           "name": "3 Piece Zari Missouri Suit- Embroidered (Pret)",
           "url": "https://www.limelight.pk/products/a6961su-xsl-633",
@@ -5503,47 +5532,32 @@
         },
         {
           "name": "Woolen Co-ord Set",
-          "url": "https://www.limelight.pk/products/r1558st-fre-168",
-          "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_2.jpg?v=1796993226",
-          "originalPrice": "Rs 12,990",
-          "currentPrice": "Rs 6,495",
-          "discount": "-50%",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_2.jpg?v=1796993226",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_3.jpg?v=1796993226",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_5.jpg?v=1796993226",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_4.jpg?v=1796993226",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_1.jpg?v=1796993226"
-          ]
-        },
-        {
-          "name": "Woolen Co-ord Set",
-          "url": "https://www.limelight.pk/products/r1557st-fre-049",
-          "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1557ST-FRE-049-WoolenCo-ordSet_5.jpg?v=1796993160",
-          "originalPrice": "Rs 11,990",
-          "currentPrice": "Rs 5,995",
-          "discount": "-50%",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1557ST-FRE-049-WoolenCo-ordSet_5.jpg?v=1796993160",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1557ST-FRE-049-WoolenCo-ordSet_2.jpg?v=1796993160",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1557ST-FRE-049-WoolenCo-ordSet_1.jpg?v=1796993160",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1557ST-FRE-049-WoolenCo-ordSet_3.jpg?v=1796993160",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1557ST-FRE-049-WoolenCo-ordSet_4.jpg?v=1796993160"
-          ]
-        },
-        {
-          "name": "Woolen Co-ord Set",
-          "url": "https://www.limelight.pk/products/r1555st-fre-034",
-          "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1555ST-FRE-034-WoolenCo-ordSet_2.jpg?v=1796992996",
+          "url": "https://www.limelight.pk/products/r2041st-fre-283",
+          "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_1.jpg?v=1796993959",
           "originalPrice": "Rs 13,990",
           "currentPrice": "Rs 6,995",
           "discount": "-50%",
           "images": [
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1555ST-FRE-034-WoolenCo-ordSet_2.jpg?v=1796992996",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1555ST-FRE-034-WoolenCo-ordSet_4.jpg?v=1796992996",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1555ST-FRE-034-WoolenCo-ordSet_1.jpg?v=1796992996",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1555ST-FRE-034-WoolenCo-ordSet_6.jpg?v=1796992996",
-            "https://cdn.shopify.com/s/files/1/2635/3244/files/R1555ST-FRE-034-WoolenCo-ordSet_5.jpg?v=1796992996"
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_1.jpg?v=1796993959",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_5.jpg?v=1796993959",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_2.jpg?v=1796993959",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_3.jpg?v=1796993959",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_4.jpg?v=1796993959"
+          ]
+        },
+        {
+          "name": "Woolen Co-ord Set",
+          "url": "https://www.limelight.pk/products/r2038st-fre-034",
+          "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/R2038ST-FRE-034-WoolenCo-ordSet_5.jpg?v=1796993769",
+          "originalPrice": "Rs 13,990",
+          "currentPrice": "Rs 6,995",
+          "discount": "-50%",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2038ST-FRE-034-WoolenCo-ordSet_5.jpg?v=1796993769",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2038ST-FRE-034-WoolenCo-ordSet_2.jpg?v=1796993769",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2038ST-FRE-034-WoolenCo-ordSet_4.jpg?v=1796993769",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2038ST-FRE-034-WoolenCo-ordSet_1.jpg?v=1796993769",
+            "https://cdn.shopify.com/s/files/1/2635/3244/files/R2038ST-FRE-034-WoolenCo-ordSet_3.jpg?v=1796993769"
           ]
         }
       ],
@@ -5675,6 +5689,66 @@
     "newArrival": true,
     "newArrivals": [
       {
+        "name": "3 Piece Slub Khaddar Suit- Embroidered (Pret)",
+        "url": "https://www.limelight.pk/products/a7876su-xsl-034",
+        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A7876SU-SML-034-3PieceSlubKhaddarSuit-Embroidered_Pret_3.jpg?v=1798547079",
+        "originalPrice": null,
+        "currentPrice": "Rs 9,890",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7876SU-SML-034-3PieceSlubKhaddarSuit-Embroidered_Pret_3.jpg?v=1798547079",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7876SU-SML-034-3PieceSlubKhaddarSuit-Embroidered_Pret_4.jpg?v=1798547079",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7876SU-SML-034-3PieceSlubKhaddarSuit-Embroidered_Pret_5.jpg?v=1798547079",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7876SU-SML-034-3PieceSlubKhaddarSuit-Embroidered_Pret_2.jpg?v=1798547079",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7876SU-SML-034-3PieceSlubKhaddarSuit-Embroidered_Pret_1.jpg?v=1798547079"
+        ]
+      },
+      {
+        "name": "3 Piece Khaddar Suit- Embroidered (Pret)",
+        "url": "https://www.limelight.pk/products/a7751su-xsl-597",
+        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A7751SU-SML-597-3PieceKhaddarSuit-Embroidered_Pret_5.jpg?v=1798545593",
+        "originalPrice": null,
+        "currentPrice": "Rs 8,490",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7751SU-SML-597-3PieceKhaddarSuit-Embroidered_Pret_5.jpg?v=1798545593",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7751SU-SML-597-3PieceKhaddarSuit-Embroidered_Pret_3.jpg?v=1798545593",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7751SU-SML-597-3PieceKhaddarSuit-Embroidered_Pret_4.jpg?v=1798545593",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7751SU-SML-597-3PieceKhaddarSuit-Embroidered_Pret_2.jpg?v=1798545593",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7751SU-SML-597-3PieceKhaddarSuit-Embroidered_Pret_1.jpg?v=1798545593"
+        ]
+      },
+      {
+        "name": "2 Piece Premium Velvet Suit- Embroidered (Pret)",
+        "url": "https://www.limelight.pk/products/a6417st-xsl-425",
+        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6417ST-SML-425-2PiecePremiumVelvetSuit-Embroidered_Pret_5.jpg?v=1798545141",
+        "originalPrice": null,
+        "currentPrice": "Rs 18,990",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6417ST-SML-425-2PiecePremiumVelvetSuit-Embroidered_Pret_5.jpg?v=1798545141",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6417ST-SML-425-2PiecePremiumVelvetSuit-Embroidered_Pret_3.jpg?v=1798545141",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6417ST-SML-425-2PiecePremiumVelvetSuit-Embroidered_Pret_4.jpg?v=1798545141",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6417ST-SML-425-2PiecePremiumVelvetSuit-Embroidered_Pret_2.jpg?v=1798545141",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6417ST-SML-425-2PiecePremiumVelvetSuit-Embroidered_Pret_1.jpg?v=1798545141"
+        ]
+      },
+      {
+        "name": "2 Piece Silk Chambray Suit (Pret)",
+        "url": "https://www.limelight.pk/products/a5574st-xsl-227",
+        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5574ST-SML-227-2PieceSilkChambraySuit_Pret_4.jpg?v=1798542932",
+        "originalPrice": null,
+        "currentPrice": "Rs 8,990",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A5574ST-SML-227-2PieceSilkChambraySuit_Pret_4.jpg?v=1798542932",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A5574ST-SML-227-2PieceSilkChambraySuit_Pret_5.jpg?v=1798542932",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A5574ST-SML-227-2PieceSilkChambraySuit_Pret_3.jpg?v=1798542932",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A5574ST-SML-227-2PieceSilkChambraySuit_Pret_2.jpg?v=1798542932",
+          "https://cdn.shopify.com/s/files/1/2635/3244/files/A5574ST-SML-227-2PieceSilkChambraySuit_Pret_1.jpg?v=1798542932"
+        ]
+      },
+      {
         "name": "2 Piece Winter Silk Suit- Embellished (Pret)",
         "url": "https://www.limelight.pk/products/a7933st-xsl-489",
         "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A7933ST-SML-489-2PieceWinterSilkSuit-Embellished_Pret_4.jpg?v=1798107178",
@@ -5733,70 +5807,10 @@
           "https://cdn.shopify.com/s/files/1/2635/3244/files/A7746ST-SML-091-KhaddarCo-ordSet_5.jpg?v=1798106672",
           "https://cdn.shopify.com/s/files/1/2635/3244/files/A7746ST-SML-091-KhaddarCo-ordSet_1.jpg?v=1798106672"
         ]
-      },
-      {
-        "name": "2 Piece Winter Silk Suit- Embellished (Pret)",
-        "url": "https://www.limelight.pk/products/a7669st-xsl-419",
-        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A7669ST-SML-419-2PieceWinterSilkSuit-Embellished_Pret_3.jpg?v=1798106584",
-        "originalPrice": null,
-        "currentPrice": "Rs 9,490",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7669ST-SML-419-2PieceWinterSilkSuit-Embellished_Pret_3.jpg?v=1798106584",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7669ST-SML-419-2PieceWinterSilkSuit-Embellished_Pret_2.jpg?v=1798106584",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7669ST-SML-419-2PieceWinterSilkSuit-Embellished_Pret_4.jpg?v=1798106584",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7669ST-SML-419-2PieceWinterSilkSuit-Embellished_Pret_5.jpg?v=1798106584",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7669ST-SML-419-2PieceWinterSilkSuit-Embellished_Pret_1.jpg?v=1798106584"
-        ]
-      },
-      {
-        "name": "2 Piece Silk Suit- Embellished (Pret)",
-        "url": "https://www.limelight.pk/products/a6942st-xsl-143",
-        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6942ST-SML-143-2PieceSilkSuit-Embellished_Pret_1.jpg?v=1798106164",
-        "originalPrice": null,
-        "currentPrice": "Rs 8,490",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6942ST-SML-143-2PieceSilkSuit-Embellished_Pret_1.jpg?v=1798106164",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6942ST-SML-143-2PieceSilkSuit-Embellished_Pret_3.jpg?v=1798106164",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6942ST-SML-143-2PieceSilkSuit-Embellished_Pret_2.jpg?v=1798106164",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6942ST-SML-143-2PieceSilkSuit-Embellished_Pret_5.jpg?v=1798106164",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A6942ST-SML-143-2PieceSilkSuit-Embellished_Pret_4.jpg?v=1798106164"
-        ]
-      },
-      {
-        "name": "2 Piece Velvet Suit- Embellished (Pret)",
-        "url": "https://www.limelight.pk/products/a8238st-xsl-227",
-        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A8238ST-SML-227-2PieceVelvetSuit-Embellished_Pret_1.jpg?v=1798022669",
-        "originalPrice": null,
-        "currentPrice": "Rs 14,990",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A8238ST-SML-227-2PieceVelvetSuit-Embellished_Pret_1.jpg?v=1798022669",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A8238ST-SML-227-2PieceVelvetSuit-Embellished_Pret_2.jpg?v=1798022669",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A8238ST-SML-227-2PieceVelvetSuit-Embellished_Pret_3.jpg?v=1798022669",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A8238ST-SML-227-2PieceVelvetSuit-Embellished_Pret_4.jpg?v=1798022669",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A8238ST-SML-227-2PieceVelvetSuit-Embellished_Pret_5.jpg?v=1798022669"
-        ]
-      },
-      {
-        "name": "3 Piece Khaddar Suit- Embroidered (Pret)",
-        "url": "https://www.limelight.pk/products/a7830su-xsl-143",
-        "image": "https://cdn.shopify.com/s/files/1/2635/3244/files/A7830SU-SML-143-3PieceKhaddarSuit-Embroidered_Pret_2.jpg?v=1798022600",
-        "originalPrice": null,
-        "currentPrice": "Rs 10,990",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7830SU-SML-143-3PieceKhaddarSuit-Embroidered_Pret_2.jpg?v=1798022600",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7830SU-SML-143-3PieceKhaddarSuit-Embroidered_Pret_1_04332726-9eaa-4877-852f-e02e8a2e74db.jpg?v=1798022600",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7830SU-SML-143-3PieceKhaddarSuit-Embroidered_Pret_3.jpg?v=1798022600",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7830SU-SML-143-3PieceKhaddarSuit-Embroidered_Pret_1.jpg?v=1798022600",
-          "https://cdn.shopify.com/s/files/1/2635/3244/files/A7830SU-SML-143-3PieceKhaddarSuit-Embroidered_Pret_2_645b6d06-5a97-438f-a761-d60837a17d08.jpg?v=1798022600"
-        ]
       }
     ],
     "newArrivalsSourceUrl": "https://www.limelight.pk/collections/new-in",
-    "checkedAt": "2026-12-28T13:59:20.555Z",
+    "checkedAt": "2026-12-29T13:23:01.242Z",
     "source": "auto",
     "logo": "https://www.limelight.pk/cdn/shop/files/LimeLight_New_Logo_Source_File-01_220x_60ba6562-d3a3-4362-83ec-25aeadc96177.svg?v=1735035472&width=500"
   },
@@ -6072,7 +6086,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://mabsh.pk/collections/all",
-    "checkedAt": "2026-12-28T13:59:22.507Z",
+    "checkedAt": "2026-12-29T13:23:03.139Z",
     "source": "auto",
     "logo": "https://mabsh.pk/cdn/shop/files/Untitled-2.png?v=1723031000&width=500"
   },
@@ -6091,6 +6105,50 @@
       "note": "We could not find a dedicated sale page on this brand's website, so we can't list individual products here. The sale itself is live — tap through to see everything on offer."
     },
     "products": [
+      {
+        "name": "MAD Premium Beige Brown Tracksuit-09",
+        "url": "https://madofficialstore.shop/products/mad-premium-beige-brown-tracksuit-09",
+        "image": "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_1.jpg?v=1792954234",
+        "originalPrice": null,
+        "currentPrice": "Rs 5,999",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_1.jpg?v=1792954234",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_5.jpg?v=1792954234",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_27.jpg?v=1792954234",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_26.jpg?v=1792954234",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_29.jpg?v=1792954234"
+        ]
+      },
+      {
+        "name": "MAD Premium Beige Green Tracksuit-06",
+        "url": "https://madofficialstore.shop/products/mad-premium-beige-green-tracksuit-06",
+        "image": "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_28.jpg?v=1792953061",
+        "originalPrice": null,
+        "currentPrice": "Rs 5,999",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_28.jpg?v=1792953061",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_20.jpg?v=1792953061",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_16.jpg?v=1792953061",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_1.jpg?v=1792953061"
+        ]
+      },
+      {
+        "name": "MAD Premium Beige Tracksuit-08",
+        "url": "https://madofficialstore.shop/products/mad-premium-g-black-tracksuit-07-copy",
+        "image": "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_9.jpg?v=1792953928",
+        "originalPrice": null,
+        "currentPrice": "Rs 5,999",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_9.jpg?v=1792953928",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_25.jpg?v=1792953928",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_6.jpg?v=1792953927",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_13.jpg?v=1792953927",
+          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_4.jpg?v=1792953927"
+        ]
+      },
       {
         "name": "MAD Premium Black Beige Tracksuit-03",
         "url": "https://madofficialstore.shop/products/mad-premium-black-beige-tracksuit-03",
@@ -6165,28 +6223,13 @@
           "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_26.jpg?v=1792952405",
           "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_23.jpg?v=1792952405"
         ]
-      },
-      {
-        "name": "MAD Premium Navy Beige W Tracksuit-10",
-        "url": "https://madofficialstore.shop/products/mad-premium-navy-beige-w-tracksuit-10",
-        "image": "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_16.jpg?v=1792954365",
-        "originalPrice": null,
-        "currentPrice": "Rs 5,999",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.47.08PM_16.jpg?v=1792954365",
-          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_4.jpg?v=1792954365",
-          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.42.59PM_24.jpg?v=1792954365",
-          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_6.jpg?v=1792954365",
-          "https://cdn.shopify.com/s/files/1/0711/7583/1811/files/WhatsAppImage2026-10-25at10.50.07PM_12.jpg?v=1792954365"
-        ]
       }
     ],
     "productsSourceUrl": "https://madofficialstore.shop/collections/all",
     "newArrival": false,
     "newArrivals": [],
     "newArrivalsSourceUrl": "https://madofficialstore.shop/collections/all",
-    "checkedAt": "2026-12-28T13:59:25.131Z",
+    "checkedAt": "2026-12-29T13:23:05.122Z",
     "source": "auto",
     "logo": "https://madofficialstore.shop/cdn/shop/files/Untitled_1080_x_1080_px_62.jpg?crop=center&height=32&v=1792979324&width=32"
   },
@@ -6531,14 +6574,14 @@
       }
     ],
     "newArrivalsSourceUrl": "https://nayadour.co/collections/new-arrival",
-    "checkedAt": "2026-12-28T13:59:27.287Z",
+    "checkedAt": "2026-12-29T13:23:07.103Z",
     "source": "auto",
     "logo": "https://nayadour.co/cdn/shop/files/naya_dour_logo_White.png?crop=center&height=32&v=1727442442&width=32"
   },
   "ninefigures": {
     "status": "sale",
     "live": {
-      "off": "ES Year End Sale | Flat 25% & 50% OFF NEW IN MEN VIEW ALL NEW ARRIVALS…",
+      "off": "ES Year End Sale | Flat 25% & 50% OFF MEN VIEW ALL NEW ARRIVALS AFTER…",
       "ends": "Check site for current details",
       "percent": 60
     },
@@ -6884,22 +6927,23 @@
         ]
       },
       {
-        "name": "Womens Sleeveless Hooded Jacket",
-        "url": "https://ninefigures.com/products/wjkt-04-aw26-sand",
-        "image": "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/Layer_50_fb9fc255-ef14-4c1a-9246-4aa04643f65e.jpg?v=1797425569",
-        "originalPrice": "Rs 9,990",
-        "currentPrice": "Rs 7,493",
+        "name": "Twill Jacket",
+        "url": "https://ninefigures.com/products/mjkt-16-aw26-black",
+        "image": "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/21-01_51dac4ec-3235-4b6c-ae50-41a3f907bb4e.webp?v=1797351040",
+        "originalPrice": "Rs 10,990",
+        "currentPrice": "Rs 8,243",
         "discount": "-25%",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/Layer_50_fb9fc255-ef14-4c1a-9246-4aa04643f65e.jpg?v=1797425569",
-          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/Layer_50.jpg?v=1797350889",
-          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/Layer_49.jpg?v=1797350889",
-          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/884A5058.jpg?v=1797350889"
+          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/21-01_51dac4ec-3235-4b6c-ae50-41a3f907bb4e.webp?v=1797351040",
+          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/21-01_2f83dd2c-8c72-4f45-be13-e0a148b00c79.webp?v=1797350006",
+          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/21-02_d0a174d1-7f1f-4f17-a159-695fe7a0ade6.webp?v=1797350006",
+          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/21-03_6ed4884c-411d-46fb-bfde-a654b2c92725.webp?v=1797350006",
+          "https://cdn.shopify.com/s/files/1/0638/8888/3878/files/21-04_0b9af4e4-cc20-4e4d-803b-a1490f358fd1.webp?v=1797350006"
         ]
       }
     ],
-    "newArrivalsSourceUrl": "https://ninefigures.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:59:29.813Z",
+    "newArrivalsSourceUrl": "https://ninefigures.com/collections/new-arrivals-men",
+    "checkedAt": "2026-12-29T13:23:09.342Z",
     "source": "auto",
     "logo": "https://ninefigures.com/cdn/shop/files/imjoigpdfmgdfmg_32x32.png?v=1716466879"
   },
@@ -6995,21 +7039,6 @@
           ]
         },
         {
-          "name": "Basic Vest Hoodie",
-          "url": "https://outfitters.com.pk/products/basic-vest-hoodie",
-          "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0546107901.jpg?v=1756979244",
-          "originalPrice": "Rs 3,990",
-          "currentPrice": "Rs 1,990",
-          "discount": "-50%",
-          "images": [
-            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0546107901.jpg?v=1756979244",
-            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0546107901._b728739e-043f-44a3-b10d-873d188e8c0a.jpg?v=1756979254",
-            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0546107901..jpg?v=1756979265",
-            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0546107901_189ff182-beac-4011-bf52-fed3d0095059.jpg?v=1756979265",
-            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0546107901_3.jpg?v=1756979259"
-          ]
-        },
-        {
           "name": "Slogan Print Sweatshirt",
           "url": "https://outfitters.com.pk/products/f0712-107",
           "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0712107619_5_copy.jpg?v=1798185914",
@@ -7020,6 +7049,21 @@
             "https://cdn.shopify.com/s/files/1/2290/7887/files/F0712107619_5_copy.jpg?v=1798185914",
             "https://cdn.shopify.com/s/files/1/2290/7887/files/F0712107619_9_copy.jpg?v=1798185914",
             "https://cdn.shopify.com/s/files/1/2290/7887/files/F0712107619_4_copy.jpg?v=1798185914"
+          ]
+        },
+        {
+          "name": "Cropped Slogan Embroidered Hoodie",
+          "url": "https://outfitters.com.pk/products/f0660-107",
+          "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0660107329-0.jpg?v=1798091536",
+          "originalPrice": "Rs 9,490",
+          "currentPrice": "Rs 6,590",
+          "discount": "-31%",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0660107329-0.jpg?v=1798091536",
+            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0660107329-3.jpg?v=1798091536",
+            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0660107329-2.jpg?v=1798091536",
+            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0660107329-1.jpg?v=1798091536",
+            "https://cdn.shopify.com/s/files/1/2290/7887/files/F0660107329_2.jpg?v=1796013294"
           ]
         }
       ],
@@ -7271,7 +7315,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://outfitters.com.pk/collections/men-new-arrivals-view-all",
-    "checkedAt": "2026-12-28T13:59:34.184Z",
+    "checkedAt": "2026-12-29T13:23:12.411Z",
     "source": "auto",
     "logo": "https://outfitters.com.pk/cdn/shop/files/B_1_2627a128-eee3-4f67-8c6a-603226158b46.png?v=1760445872&width=500"
   },
@@ -7654,7 +7698,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://raiment61.com/collections/new-in",
-    "checkedAt": "2026-12-28T13:59:36.655Z",
+    "checkedAt": "2026-12-29T13:23:14.513Z",
     "source": "auto",
     "logo": "https://raiment61.com/files/Raiment_logo_black.png"
   },
@@ -8006,7 +8050,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.sanasafinaz.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:59:39.100Z",
+    "checkedAt": "2026-12-29T13:23:16.684Z",
     "source": "auto",
     "logo": "https://sanasafinaz.com/cdn/shop/files/Sana_Safinaz_1.png?format=webp&height=104&v=1770731884"
   },
@@ -8197,21 +8241,6 @@
         ]
       },
       {
-        "name": "Sage",
-        "url": "https://sohasultan.com/products/sage",
-        "image": "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/CDB65DCC-F451-4F81-BAB4-FB817F17E52D.jpg?v=1775474538",
-        "originalPrice": null,
-        "currentPrice": "Rs 45,000",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/CDB65DCC-F451-4F81-BAB4-FB817F17E52D.jpg?v=1775474538",
-          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/3C618A80-ABDE-465E-BB46-E938DB5AE329.jpg?v=1773782975",
-          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/C1E14C79-45C1-422B-B914-4C093A733372.jpg?v=1773782974",
-          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/C6795E6D-E4A8-4417-AC23-96261725B676.jpg?v=1773782974",
-          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/ACD6374B-E48C-43F2-92EE-539FB840851D.jpg?v=1773782974"
-        ]
-      },
-      {
         "name": "Iris",
         "url": "https://sohasultan.com/products/iris",
         "image": "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/23C62866-6AD7-4FE5-ABB5-650E8D68CB78.jpg?v=1775474739",
@@ -8255,10 +8284,25 @@
           "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/7DA0EB48-980E-4E9B-A979-DF2372F9EA82.jpg?v=1768332643",
           "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/C71D4FC6-3790-4778-8958-FCC8A52793D2.jpg?v=1768332704"
         ]
+      },
+      {
+        "name": "Blossom",
+        "url": "https://sohasultan.com/products/blossom",
+        "image": "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/25010727-9F78-49E5-9855-0342E4959D9D.jpg?v=1775475196",
+        "originalPrice": null,
+        "currentPrice": "Rs 24,500",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/25010727-9F78-49E5-9855-0342E4959D9D.jpg?v=1775475196",
+          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/35339B2C-BA8A-4B60-B261-B684BF6D7A02.jpg?v=1768318301",
+          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/EE9F6D80-F4A7-4937-88C9-61637C19874C.jpg?v=1768318301",
+          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/816E44C4-6342-42A6-A8CB-C1987983E61D.jpg?v=1768318290",
+          "https://cdn.shopify.com/s/files/1/0572/5955/6928/files/A8CFF245-6E87-41F5-A9F5-B85222C2AB36.jpg?v=1768318290"
+        ]
       }
     ],
     "newArrivalsSourceUrl": "https://sohasultan.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:59:44.668Z",
+    "checkedAt": "2026-12-29T13:23:24.430Z",
     "source": "auto",
     "logo": "https://sohasultan.com/cdn/shop/files/Soha_Sultan_-_Final_Logo-30_32x32.png?v=1732098760"
   },
@@ -8343,16 +8387,16 @@
       {
         "name": "ECLIPSE REVERSIBLE JACKET",
         "url": "https://thecottonleaf.pk/products/eclipse-reversible-jacket",
-        "image": "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCLFINALJACKET.png?v=1794778630",
+        "image": "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCL_1_Split_Both_Sides.png?v=1798487952",
         "originalPrice": null,
         "currentPrice": "Rs 7,460",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCLFINALJACKET.png?v=1794778630",
-          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/04_charcoal_open_waistup.png?v=1794778761",
-          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCL_Look01_RELAXED_1x1_f4575df9-16a7-4046-95aa-39ef214a6796.png?v=1795184705",
-          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCL_Look02_FORMAL_1x1_88b0bd53-1c70-4921-a1c1-56aa5b953fe5.png?v=1795184705",
-          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCL_Look03_SMARTCASUAL_1x1_86ceb83a-a578-420b-9bd3-706752a14e31.png?v=1795184705"
+          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCL_1_Split_Both_Sides.png?v=1798487952",
+          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/Untitled-2-01_4e0061b1-b43d-4556-9ad2-d1dcfd2a33d1.png?v=1798489207",
+          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/Untitled-2-03_6f8e9483-a165-4248-a4fa-2fff2a4c5cec.png?v=1798489207",
+          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/Untitled-2-02_c6860408-17c9-4e45-8491-8d45697037f4.png?v=1798489207",
+          "https://cdn.shopify.com/s/files/1/0738/4426/1183/files/TCL_3_Charcoal_Side.png?v=1798487952"
         ]
       },
       {
@@ -8509,7 +8553,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://thecottonleaf.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:59:46.102Z",
+    "checkedAt": "2026-12-29T13:23:25.843Z",
     "source": "auto",
     "logo": "https://thecottonleaf.pk/cdn/shop/files/TCL_Logo_ab96f23c-1b75-460a-aa60-a60fb105f53a_1.webp?v=1770828507&width=600"
   },
@@ -8693,7 +8737,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://zahstudio.com.pk/collections/all",
-    "checkedAt": "2026-12-28T13:59:47.773Z",
+    "checkedAt": "2026-12-29T13:23:27.179Z",
     "source": "auto",
     "logo": "https://zahstudio.com.pk/cdn/shop/files/zah_logo_copy-removebg-preview_622x.png?v=1643969618"
   },
@@ -9047,7 +9091,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://insignia.com.pk/collections/women-new-arrival",
-    "checkedAt": "2026-12-28T13:59:50.062Z",
+    "checkedAt": "2026-12-29T13:23:29.020Z",
     "source": "auto",
     "logo": "https://insignia.com.pk/cdn/shop/files/final_logo_insignia-01_2847a8f6-7ff7-4e81-ab09-44d3d3fe386e.png?v=1686553684&width=500"
   },
@@ -9312,7 +9356,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://shopecs.com/collections/new-arrival",
-    "checkedAt": "2026-12-28T13:59:52.461Z",
+    "checkedAt": "2026-12-29T13:23:30.939Z",
     "source": "auto",
     "logo": "https://shopecs.com/cdn/shop/files/logo.png"
   },
@@ -9667,7 +9711,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.borjan.com.pk/collections/new-in-women",
-    "checkedAt": "2026-12-28T13:59:55.026Z",
+    "checkedAt": "2026-12-29T13:23:33.175Z",
     "source": "auto",
     "logo": "https://www.borjan.com.pk/cdn/shop/files/200-x-100-px_275f4c30-848c-456c-8815-f6f614f7e92f.png?v=1759384800&width=500"
   },
@@ -9808,6 +9852,21 @@
     },
     "products": [
       {
+        "name": "Adjustable Dual-Buckled Slippers - Black",
+        "url": "https://fhsofficial.com/products/adjustable-dual-buckled-slippers-black",
+        "image": "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/44F.jpg?v=1756063519",
+        "originalPrice": "Rs 6,990",
+        "currentPrice": "Rs 4,990",
+        "discount": "-29%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/44F.jpg?v=1756063519",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/44A.jpg?v=1756063519",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/44B_704f5da9-287a-4c2b-80c2-86263310054b.jpg?v=1756063519",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/12B_59d671a8-34c7-4def-a4b6-4f1f9e662c31.jpg?v=1756063519",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/12A_6a1660b5-b725-450e-b392-59fc7dbf64d7.jpg?v=1756063519"
+        ]
+      },
+      {
         "name": "Adjustable Shoe Tree",
         "url": "https://fhsofficial.com/products/adjustable-shoe-tree",
         "image": "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/25.png?v=1767004055",
@@ -9866,6 +9925,21 @@
         ]
       },
       {
+        "name": "Back Cutaway Collar Shirt",
+        "url": "https://fhsofficial.com/products/back-cutaway-collar-shirt",
+        "image": "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/17A.jpg?v=1756063534",
+        "originalPrice": "Rs 5,990",
+        "currentPrice": "Rs 4,195",
+        "discount": "-30%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/17A.jpg?v=1756063534",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/17B_c341aad1-41e5-4781-902d-f0ecfb51701a.jpg?v=1756063534",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/16_4.jpg?v=1756063534",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/16_3_53094cbc-18ca-49b8-ae6a-d5aaa0926aaa.jpg?v=1756063534",
+          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/17D_c1cda0d4-d930-4119-a570-8a59fc7c750e.jpg?v=1756063535"
+        ]
+      },
+      {
         "name": "Basket-weave Patterned Moccasins - Black",
         "url": "https://fhsofficial.com/products/basket-weave-patterned-moccasins-black",
         "image": "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/3B_714ccbfd-3a5b-4dde-9316-121b9fa8b63c.jpg?v=1756063460",
@@ -9893,36 +9967,6 @@
           "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/16_2_38af5e1b-b341-4cba-b78a-63230ecbb41c.jpg?v=1756063531",
           "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/16_1_b001f5ea-2049-43b5-a3bc-2d2c005e1649.jpg?v=1756063531",
           "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/16D_eca06103-f4ce-47cc-b56a-5b5e80ffca8a.jpg?v=1756063532"
-        ]
-      },
-      {
-        "name": "Black Clipped Moccasin",
-        "url": "https://fhsofficial.com/products/black-clipped-moccasin",
-        "image": "https://cdn.shopify.com/s/files/1/0575/3887/1502/products/black-clipped-moccasin-397892.jpg?v=1756064201",
-        "originalPrice": "Rs 19,500",
-        "currentPrice": "Rs 15,600",
-        "discount": "-20%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/products/black-clipped-moccasin-397892.jpg?v=1756064201",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/products/black-clipped-moccasin-803704.jpg?v=1756064201",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/products/black-clipped-moccasin-914403.jpg?v=1756064201",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/products/black-clipped-moccasin-792977.jpg?v=1756064201",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/products/black-clipped-moccasin-287719.jpg?v=1756064201"
-        ]
-      },
-      {
-        "name": "Blackford Buffalo Loafer - Black",
-        "url": "https://fhsofficial.com/products/blackford-buffalo-loafer-black",
-        "image": "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/13B_31b94912-f099-4e42-8507-23b27b32d3e6.jpg?v=1795499987",
-        "originalPrice": "Rs 12,990",
-        "currentPrice": "Rs 10,390",
-        "discount": "-20%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/13B_31b94912-f099-4e42-8507-23b27b32d3e6.jpg?v=1795499987",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/13I_3d9af23e-0dee-4351-b227-777e052dc771.jpg?v=1795499986",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/13F_2957e6cf-ee0a-4e82-9cb1-5dd2e8237798.jpg?v=1795499987",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/13_fe07de20-2d9d-4ffe-aa57-4953283f6fe6.jpg?v=1795499986",
-          "https://cdn.shopify.com/s/files/1/0575/3887/1502/files/13C_19a47154-afdb-405f-a1fa-15ff1b4ce6d4.jpg?v=1795499987"
         ]
       }
     ],
@@ -10051,7 +10095,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://fhsofficial.com/collections/new-in",
-    "checkedAt": "2026-12-28T13:59:57.567Z",
+    "checkedAt": "2026-12-29T13:23:35.350Z",
     "source": "auto",
     "logo": "https://fhsofficial.com/cdn/shop/files/fhs-logo_32x32.png?v=1623130354"
   },
@@ -10300,7 +10344,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://giorgiovanti.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T13:59:59.391Z",
+    "checkedAt": "2026-12-29T13:23:37.031Z",
     "source": "auto",
     "logo": "https://giorgiovanti.com/cdn/shop/files/newlogopng.png?crop=center&height=600&v=1782192239&width=600"
   },
@@ -10428,7 +10472,7 @@
     "newArrival": false,
     "newArrivals": [],
     "newArrivalsSourceUrl": "https://saazstore.com/collections/all",
-    "checkedAt": "2026-12-28T14:00:01.058Z",
+    "checkedAt": "2026-12-29T13:23:38.421Z",
     "source": "auto",
     "logo": "https://saazstore.com/cdn/shop/files/saaz_1.png?v=1791373525&width=500"
   },
@@ -10780,9 +10824,9 @@
       }
     ],
     "newArrivalsSourceUrl": "https://jutay.co/collections/new-arrival",
-    "checkedAt": "2026-12-28T14:00:04.346Z",
+    "checkedAt": "2026-12-29T13:23:40.669Z",
     "source": "auto",
-    "logo": "https://jutay.co/cdn/shop/t/21/assets/logo.png?v=21062"
+    "logo": "https://jutay.co/cdn/shop/t/21/assets/logo.png?v=21124"
   },
   "ndure": {
     "status": "sale",
@@ -11166,7 +11210,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.ndure.com/collections/new-in",
-    "checkedAt": "2026-12-28T14:00:06.336Z",
+    "checkedAt": "2026-12-29T13:23:42.334Z",
     "source": "auto",
     "logo": "https://www.ndure.com/cdn/shop/files/logo_2_8576e595-38de-4ceb-a299-52968609c0b7.svg?v=1696359047&width=500"
   },
@@ -11325,9 +11369,9 @@
         "name": "Beige Orbit Everyday Sneaker 4.0",
         "url": "https://onedegree.com.pk/products/beige-orbit-4-0",
         "image": "https://cdn.shopify.com/s/files/1/0562/8503/6605/files/P250407150056_Side_jpg_16copy.jpg?v=1757506483",
-        "originalPrice": "Rs 13,000",
-        "currentPrice": "Rs 7,800",
-        "discount": "-40%",
+        "originalPrice": null,
+        "currentPrice": "Rs 13,000",
+        "discount": null,
         "images": [
           "https://cdn.shopify.com/s/files/1/0562/8503/6605/files/P250407150056_Side_jpg_16copy.jpg?v=1757506483",
           "https://cdn.shopify.com/s/files/1/0562/8503/6605/files/01_13a38b92-7d56-46fb-96ed-0714d4cf1853.jpg?v=1757506483",
@@ -11385,9 +11429,9 @@
         "name": "Black & Red Flite Prima",
         "url": "https://onedegree.com.pk/products/black-red-flite-prima",
         "image": "https://cdn.shopify.com/s/files/1/0562/8503/6605/files/5_0007_009593920-755-42_up_jpg_2.jpg?v=1767611691",
-        "originalPrice": "Rs 9,999",
-        "currentPrice": "Rs 5,999",
-        "discount": "-40%",
+        "originalPrice": null,
+        "currentPrice": "Rs 9,999",
+        "discount": null,
         "images": [
           "https://cdn.shopify.com/s/files/1/0562/8503/6605/files/5_0007_009593920-755-42_up_jpg_2.jpg?v=1767611691",
           "https://cdn.shopify.com/s/files/1/0562/8503/6605/files/5_0010_009593920-755-42_up_jpg_7.jpg?v=1767611691",
@@ -11552,7 +11596,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://onedegree.com.pk/collections/summer-new-arrivals-2026",
-    "checkedAt": "2026-12-28T14:00:08.635Z",
+    "checkedAt": "2026-12-29T13:23:44.424Z",
     "source": "auto",
     "logo": "https://onedegree.com.pk/cdn/shop/files/1od-black-favicon.png?crop=center&height=180&v=1740548594&width=180"
   },
@@ -11928,7 +11972,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://servis.pk/collections/kids-new-arrivals",
-    "checkedAt": "2026-12-28T14:00:10.624Z",
+    "checkedAt": "2026-12-29T13:23:46.157Z",
     "source": "auto",
     "logo": "https://servis.pk/cdn/shop/files/new-servis-0122.png?v=1709385446&width=500"
   },
@@ -12078,128 +12122,112 @@
     "newArrival": true,
     "newArrivals": [
       {
-        "name": "Pink Sneaker For Ladies AT7656",
-        "url": "https://stylo.pk/products/pink-sneaker-for-ladies-at7656",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT765618_3.webp?v=1798449864",
-        "originalPrice": null,
-        "currentPrice": "Rs 7,000",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT765618_3.webp?v=1798449864",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT765618_2.webp?v=1798449864",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT765618_4.webp?v=1798449864",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT765618_1.webp?v=1798449864",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
-        ]
-      },
-      {
-        "name": "Grey Sneaker For Ladies AT7606",
-        "url": "https://stylo.pk/products/grey-sneaker-for-ladies-at7606",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760607_1.webp?v=1798449865",
-        "originalPrice": null,
-        "currentPrice": "Rs 7,000",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760607_1.webp?v=1798449865",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760607_2.webp?v=1798449854",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760607_4.webp?v=1798449864",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760607_3.webp?v=1798449865",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
-        ]
-      },
-      {
-        "name": "Beige Sneaker For Ladies AT7602",
-        "url": "https://stylo.pk/products/beige-sneaker-for-ladies-at7602",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760262_1.webp?v=1798449859",
-        "originalPrice": null,
-        "currentPrice": "Rs 7,000",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760262_1.webp?v=1798449859",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760262_2.webp?v=1798449845",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760262_3.webp?v=1798449859",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT760262_4.webp?v=1798449863",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
-        ]
-      },
-      {
-        "name": "Fawn Sneaker For Ladies AT7558",
-        "url": "https://stylo.pk/products/fawn-sneaker-for-ladies-at7558",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755814_1.webp?v=1798449851",
-        "originalPrice": null,
-        "currentPrice": "Rs 5,000",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755814_1.webp?v=1798449851",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755814_2.webp?v=1798449853",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755814_4.webp?v=1798449844",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755814_3.webp?v=1798449844",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
-        ]
-      },
-      {
-        "name": "Grey Sneaker For Ladies AT7552",
-        "url": "https://stylo.pk/products/grey-sneaker-for-ladies-at7552",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755207_4.webp?v=1798449843",
-        "originalPrice": null,
-        "currentPrice": "Rs 6,500",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755207_4.webp?v=1798449843",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755207_2.webp?v=1798449843",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755207_3.webp?v=1798449851",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT755207_1.webp?v=1798449842",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
-        ]
-      },
-      {
-        "name": "Pink Sneaker For Ladies AT7527",
-        "url": "https://stylo.pk/products/pink-sneaker-for-ladies-at7527",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT752718_1.webp?v=1798449863",
-        "originalPrice": null,
-        "currentPrice": "Rs 4,800",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT752718_1.webp?v=1798449863",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT752718.webp?v=1798449851",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT752718_2.webp?v=1798449861",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/AT752718_3.webp?v=1798449864",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
-        ]
-      },
-      {
-        "name": "Black Pumps For Ladies WN1622",
-        "url": "https://stylo.pk/products/black-pumps-for-ladies-wn1622",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN162201_3.webp?v=1798449794",
-        "originalPrice": "Rs 8,000",
-        "currentPrice": "Rs 6,320",
+        "name": "Silver Winter Acrylic Shawl PW685316",
+        "url": "https://stylo.pk/products/silver-winter-acrylic-shawl-pw685316",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685316_3.webp?v=1798537888",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
         "discount": "-21%",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN162201_3.webp?v=1798449794",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN162201_4.webp?v=1798449763",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN162201_1.webp?v=1798449794",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN162201_2.webp?v=1798449795",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685316_3.webp?v=1798537888",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685316_1.webp?v=1798537888",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685316_2.webp?v=1798537896"
         ]
       },
       {
-        "name": "Beige Pumps For Ladies WN1619",
-        "url": "https://stylo.pk/products/beige-pumps-for-ladies-wn1619",
-        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN161962_3.webp?v=1798449751",
-        "originalPrice": "Rs 7,500",
-        "currentPrice": "Rs 5,930",
+        "name": "Seagreen Winter Acrylic Shawl PW685353",
+        "url": "https://stylo.pk/products/seagreen-winter-acrylic-shawl-pw685353",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685353_1.webp?v=1798537893",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
         "discount": "-21%",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN161962_3.webp?v=1798449751",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN161962_1.webp?v=1798449761",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN161962_4.webp?v=1798449762",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/WN161962_2.webp?v=1798449749",
-          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/Size_chart_New_ebd0770c-98c9-46f8-a7ff-7c21f3833a1c.jpg?v=1775632160"
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685353_1.webp?v=1798537893",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685353_2.webp?v=1798537899",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685353_3.webp?v=1798537894"
+        ]
+      },
+      {
+        "name": "Purple Winter Acrylic Shawl PW685366",
+        "url": "https://stylo.pk/products/purple-winter-acrylic-shawl-pw685366",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685366_1.webp?v=1798537890",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
+        "discount": "-21%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685366_1.webp?v=1798537890",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685366_2.webp?v=1798537897",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685366_3.webp?v=1798537894"
+        ]
+      },
+      {
+        "name": "Pink Winter Acrylic Shawl PW685318",
+        "url": "https://stylo.pk/products/pink-winter-acrylic-shawl-pw685318",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685318_3.webp?v=1798537895",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
+        "discount": "-21%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685318_3.webp?v=1798537895",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685318_2.webp?v=1798537898",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685318_1.webp?v=1798537889"
+        ]
+      },
+      {
+        "name": "Peach Winter Acrylic Shawl PW685323",
+        "url": "https://stylo.pk/products/peach-winter-acrylic-shawl-pw685323",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685323_1.webp?v=1798537895",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
+        "discount": "-21%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685323_1.webp?v=1798537895",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685323_2.webp?v=1798537899",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685323_3.webp?v=1798537895"
+        ]
+      },
+      {
+        "name": "Navy Winter Acrylic Shawl PW685348",
+        "url": "https://stylo.pk/products/navy-winter-acrylic-shawl-pw685348",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685348_3.webp?v=1798537893",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
+        "discount": "-21%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685348_3.webp?v=1798537893",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685348_2.webp?v=1798537892",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685348_1.webp?v=1798537892"
+        ]
+      },
+      {
+        "name": "Mustard Winter Acrylic Shawl PW685306",
+        "url": "https://stylo.pk/products/mustard-winter-acrylic-shawl-pw685306",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685306_1.webp?v=1798537893",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
+        "discount": "-21%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685306_1.webp?v=1798537893",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685306_2.webp?v=1798537899",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685306_3.webp?v=1798537888"
+        ]
+      },
+      {
+        "name": "Maroon Winter Acrylic Shawl PW685305",
+        "url": "https://stylo.pk/products/maroon-winter-acrylic-shawl-pw685305",
+        "image": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685305_2.webp?v=1798537887",
+        "originalPrice": "Rs 3,500",
+        "currentPrice": "Rs 2,770",
+        "discount": "-21%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685305_2.webp?v=1798537887",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685305_3.webp?v=1798537893",
+          "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/PW685305_1.webp?v=1798537898"
         ]
       }
     ],
     "newArrivalsSourceUrl": "https://stylo.pk/collections/new-in",
-    "checkedAt": "2026-12-28T14:00:13.635Z",
+    "checkedAt": "2026-12-29T13:23:48.468Z",
     "source": "auto",
     "logo": "https://stylo.pk/cdn/shop/files/Untitled-1.svg?v=1721730862&width=240"
   },
@@ -12478,7 +12506,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.tsmco.com.pk/collections/all",
-    "checkedAt": "2026-12-28T14:00:15.920Z",
+    "checkedAt": "2026-12-29T13:23:50.266Z",
     "source": "auto",
     "logo": "https://www.tsmandco.co/cdn/shop/files/TSM-tag-optimized-header_119x.png?v=1753808569"
   },
@@ -12705,7 +12733,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://dolcevitahome.com.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:18.434Z",
+    "checkedAt": "2026-12-29T13:23:52.381Z",
     "source": "auto",
     "logo": "https://dolcevitahome.com.pk/cdn/shop/files/logo_1.png?v=1786521572&width=140"
   },
@@ -13013,7 +13041,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://habitt.com/collections/new-arrival",
-    "checkedAt": "2026-12-28T14:00:20.284Z",
+    "checkedAt": "2026-12-29T13:23:53.667Z",
     "source": "auto",
     "logo": "https://habitt.com/cdn/shop/files/UR_habitt_RGB_32x32_af2e1940-9e66-4920-ab4b-83dcc062c2c7_32x32.webp?v=1695649086"
   },
@@ -13267,7 +13295,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.ideas.com.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:23.870Z",
+    "checkedAt": "2026-12-29T13:23:55.890Z",
     "source": "auto",
     "logo": "https://www.gulahmedshop.com/cdn/shop/files/Ideas_by_Gul_Ahmed_logo_702e259d-7a37-4625-a329-9c101d253711.png?crop=center&height=32&v=1782797528&width=32"
   },
@@ -13575,7 +13603,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://chenone.com/en-pakistan/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:26.189Z",
+    "checkedAt": "2026-12-29T13:23:58.824Z",
     "source": "auto",
     "logo": "https://chenone.com/cdn/shop/files/black.png?v=1763555836&width=500"
   },
@@ -13864,7 +13892,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://interwood.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:28.395Z",
+    "checkedAt": "2026-12-29T13:24:00.523Z",
     "source": "auto",
     "logo": "https://cdn.shopify.com/s/files/1/0777/5666/2055/files/interwood_favicon_20250709.ico"
   },
@@ -13880,7 +13908,7 @@
       "sourceUrl": "https://saeedghani.pk/collections/deals-kits",
       "products": [
         {
-          "name": "Bundle of 4 Shampoos at the price of 3",
+          "name": "Shampoo Bundle Deal | Buy 3, Get 1 Free",
           "url": "https://saeedghani.pk/products/bundle-of-4-shampoo-at-the-price-of-3",
           "image": "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/Bundle_of_4_Shampoos_at_the_price_of_3.webp?v=1792247574",
           "originalPrice": "Rs 1,800",
@@ -13898,13 +13926,13 @@
         {
           "name": "Face Wash Duo for Rs. 499",
           "url": "https://saeedghani.pk/products/face-wash-duo-for-rs-499",
-          "image": "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/Face_Wash_Duo_for_Rs._499_3fce3366-ff09-4339-ba47-f1766d704e55.webp?v=1792475482",
+          "image": "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/FW_Bundle_Charcoal_Rice.webp?v=1798546179",
           "originalPrice": "Rs 600",
           "currentPrice": "Rs 499",
           "discount": "-17%",
           "images": [
-            "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/Face_Wash_Duo_for_Rs._499_3fce3366-ff09-4339-ba47-f1766d704e55.webp?v=1792475482",
-            "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/Facewash_Duo_Mockup_copy_jpg.jpg?v=1797851375"
+            "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/FW_Bundle_Charcoal_Rice.webp?v=1798546179",
+            "https://cdn.shopify.com/s/files/1/0434/3604/8550/files/FW_Bundle_Healthy_White_Rice.webp?v=1798546581"
           ]
         },
         {
@@ -14152,7 +14180,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://saeedghani.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:30.574Z",
+    "checkedAt": "2026-12-29T13:24:02.325Z",
     "source": "auto",
     "logo": "https://saeedghani.pk/cdn/shop/files/SG-logo_32x32.png?v=1613775667"
   },
@@ -14486,7 +14514,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://pk.hemaniherbals.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:32.719Z",
+    "checkedAt": "2026-12-29T13:24:04.264Z",
     "source": "auto",
     "logo": "https://pk.hemaniherbals.com/cdn/shop/files/hemani-logo1.png?v=1769439725"
   },
@@ -14522,9 +14550,9 @@
         "name": "0006 MR.ART MAGIC DRAWING PAD",
         "url": "https://alfatah.pk/products/0006-mr-art-magic-drawing-pad",
         "image": "https://cdn.shopify.com/s/files/1/0777/0954/1664/files/NewProject-2026-08-27T152604.579.png?v=1787826375",
-        "originalPrice": null,
-        "currentPrice": "Rs 105",
-        "discount": null
+        "originalPrice": "Rs 105",
+        "currentPrice": "Rs 100",
+        "discount": "-5%"
       },
       {
         "name": "0007 MOON GLOW COLORING BOOKS",
@@ -14636,7 +14664,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://alfatah.pk/collections/new-arrival",
-    "checkedAt": "2026-12-28T14:00:35.402Z",
+    "checkedAt": "2026-12-29T13:24:06.694Z",
     "source": "auto",
     "logo": "https://alfatah.pk/cdn/shop/files/logo_48px.png?crop=center&height=32&v=1784354167&width=32"
   },
@@ -14729,104 +14757,115 @@
     "newArrival": true,
     "newArrivals": [
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403110",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0072..jpg?v=1798454452",
+        "name": "Eminent Men's Formal Shirt",
+        "url": "https://chasevalue.pk/products/eminent-mens-formal-shirt-eminent-a2472170101",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/2_a9cd2d14-cc12-493c-8cfb-af5882546bff.jpg?v=1798545368",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 2,299",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0072..jpg?v=1798454452",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0072...jpg?v=1798454452"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/2_a9cd2d14-cc12-493c-8cfb-af5882546bff.jpg?v=1798545368",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08867..jpg?v=1798545404",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/3_0da9748b-604b-4a2c-8048-7ef0258474ab.jpg?v=1798545379",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/1_3890a2ae-2414-4f8e-b31c-15da7beeb33a.jpg?v=1798545379",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/3_7ac966d7-f45e-4e8a-909f-caf91ea237fd.jpg?v=1798545416"
         ]
       },
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403109",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0087..jpg?v=1798454439",
+        "name": "Eminent Women's Minimizer Bra",
+        "url": "https://chasevalue.pk/products/eminent-womens-minimizer-bra-eminent-a2393460204",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08669_a4be7dae-10df-4e6e-b653-511cd3ad3fa8.jpg?v=1798541586",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 2,199",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0087..jpg?v=1798454439",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0087...jpg?v=1798454439"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08669_a4be7dae-10df-4e6e-b653-511cd3ad3fa8.jpg?v=1798541586",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08687_022e3468-e60a-46e5-a0d4-5a902077432a.jpg?v=1798541597",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08679_c61d49e7-c9f7-48ea-abfd-b55be68626ee.jpg?v=1798541576",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08670_169018bf-a700-4101-93e7-54cd047ebdd2.jpg?v=1798541589",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08688_982f4a4c-589c-443c-bf25-75a3c27f7555.jpg?v=1798541600"
         ]
       },
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403108",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0098..jpg?v=1798454430",
+        "name": "Eminent Women's Minimizer Bra",
+        "url": "https://chasevalue.pk/products/eminent-womens-minimizer-bra-eminent-a2393450104",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08674_0b48d758-d88d-4516-8f76-e5b80c2f3132.jpg?v=1798541426",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 1,995",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0098..jpg?v=1798454430",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0098...jpg?v=1798454430"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08674_0b48d758-d88d-4516-8f76-e5b80c2f3132.jpg?v=1798541426",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08664_397b4482-a9f9-4105-8210-4133717f4910.jpg?v=1798541461",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08692_c2906d93-36fd-4947-92c7-fb47c17360a1.jpg?v=1798541479",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08675_71565409-8630-48be-b6a4-61f83a5a4cb5.jpg?v=1798541450",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08665_8ab577ab-9df4-4175-b573-6df8569fcf6a.jpg?v=1798541465"
         ]
       },
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403107",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0017..jpg?v=1798454421",
+        "name": "Girls Cotton Pants",
+        "url": "https://chasevalue.pk/products/girls-cotton-pants-chase-value-a25645201",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08560..jpg?v=1798538426",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 1,099",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0017..jpg?v=1798454421",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0017...jpg?v=1798454421"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08560..jpg?v=1798538426",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08556..jpg?v=1798538680",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08547..jpg?v=1798538556",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08561_81dfa39f-c108-4b51-be59-7d218400bd95.jpg?v=1798538432",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DSC08560...jpg?v=1798538432"
         ]
       },
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403106",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0032..jpg?v=1798454415",
+        "name": "Eminent Nail Filer",
+        "url": "https://chasevalue.pk/products/eminent-nail-filer-eminent-745178341073",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0018-Photoroomcopy_c1ff51d1-79c7-4aa3-a9ab-1f7baf3d886a.jpg?v=1798541919",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 399",
+        "discount": null
+      },
+      {
+        "name": "Eminent Foot Filer",
+        "url": "https://chasevalue.pk/products/eminent-foot-filer-eminent-745178341165",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0004-Photoroomcopy_8d6e2ed7-94c2-4bb5-be32-b1ed6d7498ec.jpg?v=1798542712",
+        "originalPrice": null,
+        "currentPrice": "Rs 499",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0032..jpg?v=1798454415",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0032...jpg?v=1798454417"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0004-Photoroomcopy_8d6e2ed7-94c2-4bb5-be32-b1ed6d7498ec.jpg?v=1798542712",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0001-Photoroomcopy_effb0372-41cf-4407-b6ea-3b0853c23f96.jpg?v=1798542712",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0002-Photoroomcopy_4fb140c5-d733-4c15-8838-fc2f1330cb2e.jpg?v=1798542712",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0003-Photoroomcopy_eb48885b-d720-468a-8ce8-b5d23a505ba7.jpg?v=1798542712"
         ]
       },
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403105",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0103._b2d61c91-6d70-4297-8332-03cd3081bd91.jpg?v=1798454402",
+        "name": "Eminent Foot Filer",
+        "url": "https://chasevalue.pk/products/eminent-foot-filer-eminent-745178341196",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0008-Photoroomcopy_efa6a507-2b7c-4adb-a578-340feea93181.jpg?v=1798542748",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 799",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0103._b2d61c91-6d70-4297-8332-03cd3081bd91.jpg?v=1798454402",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0103...jpg?v=1798454402"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0008-Photoroomcopy_efa6a507-2b7c-4adb-a578-340feea93181.jpg?v=1798542748",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0007-Photoroomcopy_8e6c0b61-68c8-4eae-a997-5db41169f617.jpg?v=1798542748",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0006-Photoroomcopy_d8835903-c80e-463f-afbf-8ee4d55847ba.jpg?v=1798542748"
         ]
       },
       {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403104",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0083..jpg?v=1798454392",
+        "name": "Eminent Nail Clipper",
+        "url": "https://chasevalue.pk/products/eminent-nail-clipper-eminent-745178341097",
+        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0015-Photoroomcopy_128ec6b5-229d-4a91-9430-4d39c01d5622.jpg?v=1798542082",
         "originalPrice": null,
-        "currentPrice": "Rs 199",
+        "currentPrice": "Rs 499",
         "discount": null,
         "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0083..jpg?v=1798454392",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0083.._e5b493b2-7f05-4372-94b7-8c85eb462ceb.jpg?v=1798454392"
-        ]
-      },
-      {
-        "name": "Eminent Men's Sneaker Socks",
-        "url": "https://chasevalue.pk/products/eminent-mens-sneaker-socks-eminent-a25403103",
-        "image": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0034..jpg?v=1798454383",
-        "originalPrice": null,
-        "currentPrice": "Rs 199",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0034..jpg?v=1798454383",
-          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0034.._a77c523d-a849-48cc-8102-8e9b0ee18a9f.jpg?v=1798454383"
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0015-Photoroomcopy_128ec6b5-229d-4a91-9430-4d39c01d5622.jpg?v=1798542082",
+          "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/DZ7A0015...copy.jpg?v=1798542082"
         ]
       }
     ],
     "newArrivalsSourceUrl": "https://chasevalue.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:39.368Z",
+    "checkedAt": "2026-12-29T13:24:10.571Z",
     "source": "auto",
     "logo": "https://cdn.shopify.com/s/files/1/0081/3504/9293/files/logo_chase.png?v=1652162803"
   },
@@ -15044,7 +15083,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.bhojascollections.com/collections/new-arrival",
-    "checkedAt": "2026-12-28T14:00:46.134Z",
+    "checkedAt": "2026-12-29T13:24:17.501Z",
     "source": "auto",
     "logo": "https://www.bhojascollections.com/cdn/shop/files/Bhojas_Collection_Logo_x60.png?v=1780384640"
   },
@@ -15124,6 +15163,21 @@
         ]
       },
       {
+        "name": "AMPLE - CURIO",
+        "url": "https://hub.com.pk/products/tw7000-003",
+        "image": "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09453copy.jpg?v=1793269490",
+        "originalPrice": null,
+        "currentPrice": "Rs 6,990",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09453copy.jpg?v=1793269490",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09455copy.jpg?v=1793269491",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09445copy.jpg?v=1793269491",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09447copy.jpg?v=1793269491",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09454copy.jpg?v=1793269491"
+        ]
+      },
+      {
         "name": "Apex - BLACK",
         "url": "https://hub.com.pk/products/lt0030-003",
         "image": "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/LT0030-003_12_abf59596-5ea5-45cd-b13a-845d02751c6d.jpg?v=1798018679",
@@ -15165,21 +15219,6 @@
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-002_3.jpg?v=1757147948",
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-002_1.jpg?v=1757147948",
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/5000x50003_e9f500a6-0464-4625-ba74-5511f71f32ad.jpg?v=1757147948"
-        ]
-      },
-      {
-        "name": "ASCENT - BLUE",
-        "url": "https://hub.com.pk/products/mw310a-003",
-        "image": "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-003_2.jpg?v=1757147946",
-        "originalPrice": null,
-        "currentPrice": "Rs 4,990",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-003_2.jpg?v=1757147946",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-003_4.jpg?v=1757147946",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-003_3.jpg?v=1757147947",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/MW310A-003_1.jpg?v=1757147947",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/5000x50003_94136f80-cd9d-4c70-b991-81d888e195e5.jpg?v=1757147947"
         ]
       }
     ],
@@ -15229,21 +15268,6 @@
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09667copy.jpg?v=1798028053",
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09750copy_JPG.jpg?v=1798028053",
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09669copy.jpg?v=1798028053"
-        ]
-      },
-      {
-        "name": "WILLOW - BORDO",
-        "url": "https://hub.com.pk/products/lb0143-029",
-        "image": "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09537copy_c83d7aa1-25a8-41c2-899e-0aabdbc9773b.jpg?v=1798028411",
-        "originalPrice": null,
-        "currentPrice": "Rs 23,990",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09537copy_c83d7aa1-25a8-41c2-899e-0aabdbc9773b.jpg?v=1798028411",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09540copy.jpg?v=1798028411",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09541copy.jpg?v=1798028411",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09571copy_2378fbe6-dc51-41fc-a0a7-e3e07fb2cef0.jpg?v=1798028411",
-          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09573copy.jpg?v=1798028411"
         ]
       },
       {
@@ -15305,10 +15329,25 @@
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09568copy.jpg?v=1798028388",
           "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09576copy_8c69285d-7be6-4a9b-975c-54e83341e62f.jpg?v=1798028388"
         ]
+      },
+      {
+        "name": "GLOSS - BLACK BLACK",
+        "url": "https://hub.com.pk/products/lb090a-009",
+        "image": "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09581copy.jpg?v=1798028651",
+        "originalPrice": null,
+        "currentPrice": "Rs 27,990",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09581copy.jpg?v=1798028651",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09584copy.jpg?v=1798028651",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09582copy.jpg?v=1798028651",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09616copy_b0fba04c-e269-43cd-9024-b04137485f16.jpg?v=1798028651",
+          "https://cdn.shopify.com/s/files/1/0535/0506/5136/files/DSC09631copy.jpg?v=1798028651"
+        ]
       }
     ],
     "newArrivalsSourceUrl": "https://hub.com.pk/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:48.263Z",
+    "checkedAt": "2026-12-29T13:24:19.227Z",
     "source": "auto",
     "logo": "https://hub.com.pk/cdn/shop/files/Desktop-Logo-Hub-White-46a0196-hub_2_copy_140x@2x.png?v=1613230466"
   },
@@ -15562,7 +15601,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://jafferjees.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:50.000Z",
+    "checkedAt": "2026-12-29T13:24:20.764Z",
     "source": "auto",
     "logo": "https://usa.jafferjees.com/cdn/shop/files/Website_new_images_2348_x_2348_px_200_x_90_px.png?v=1797407797&width=200"
   },
@@ -15824,7 +15863,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://fioure.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:00:51.691Z",
+    "checkedAt": "2026-12-29T13:24:22.375Z",
     "source": "auto",
     "logo": "https://fioure.com/cdn/shop/files/IMG-20260204-WA0059.jpg_-_Edited.png?v=1770219116&width=1333"
   },
@@ -15968,7 +16007,7 @@
     "newArrival": false,
     "newArrivals": [],
     "newArrivalsSourceUrl": "https://obipelle.com/collections/all",
-    "checkedAt": "2026-12-28T14:00:53.788Z",
+    "checkedAt": "2026-12-29T13:24:24.078Z",
     "source": "auto",
     "logo": "https://obipelle.co.uk/cdn/shop/files/obi_pelle_logo_1000x1000_transparent.png?v=1789597365&width=512"
   },
@@ -16221,19 +16260,6 @@
         ]
       },
       {
-        "name": "Maybelline SuperStay Matte Ink 75 Fighter",
-        "url": "https://allurebeauty.pk/products/maybelline-superstay-matte-ink-75-fighter",
-        "image": "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/1048730_1.jpg?v=1797550975",
-        "originalPrice": "Rs 3,399",
-        "currentPrice": "Rs 2,351",
-        "discount": "-31%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/1048730_1.jpg?v=1797550975",
-          "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/1048730_2.jpg?v=1797550976",
-          "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/127181-1.png?v=1797550975"
-        ]
-      },
-      {
         "name": "Maybelline SuperStay Matte Ink 50 Voyager",
         "url": "https://allurebeauty.pk/products/maybelline-superstay-matte-ink-50-voyager-6902395682998",
         "image": "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/maybelline-new-york-super-stay-matte-ink-liquid-lipstick-50-voyager-5-g_7_display_1568192829_a1c569a0.jpg?v=1797550977",
@@ -16257,22 +16283,35 @@
           "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/1048735_2.jpg?v=1797550973",
           "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/1048735_3.jpg?v=1797550973"
         ]
+      },
+      {
+        "name": "Maybelline SuperStay Matte Ink 130 Self Starter",
+        "url": "https://allurebeauty.pk/products/maybelline-superstay-matte-ink-130-self-starter",
+        "image": "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/superstaymatteink-130-self-starter-4-1500x1500.jpg?v=1797550971",
+        "originalPrice": "Rs 3,399",
+        "currentPrice": "Rs 2,351",
+        "discount": "-31%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/superstaymatteink-130-self-starter-4-1500x1500.jpg?v=1797550971",
+          "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/superstaymatteink-130-self-starter-1-1500x1500.jpg?v=1797550971",
+          "https://cdn.shopify.com/s/files/1/0568/4635/2438/files/superstaymatteink-130-self-starter-1500x1500.jpg?v=1797550971"
+        ]
       }
     ],
     "newArrivalsSourceUrl": "https://allurebeauty.pk/collections/maybelline-new-arrivals",
-    "checkedAt": "2026-12-28T14:00:56.038Z",
+    "checkedAt": "2026-12-29T13:24:26.048Z",
     "source": "auto",
     "logo": "https://allurebeauty.pk/REPLACE_WITH_LOGO_CDN_URL"
   },
   "glowandglee": {
     "status": "sale",
     "live": {
-      "off": "🎁 Bundles &amp; Kits: Up to 25% Off. Shop Bundles 🚚 Free Shipping on…",
+      "off": "n New Year Sale &middot; Flat 20% off &middot; 31 Dec to 4 Jan Skin Go…",
       "ends": "Check site for current details",
       "percent": 60
     },
     "sale": {
-      "headline": "25% Off",
+      "headline": "20% off",
       "sourceUrl": "https://glownglee.com/",
       "products": [],
       "productsFound": 0,
@@ -16398,7 +16437,7 @@
     "newArrival": false,
     "newArrivals": [],
     "newArrivalsSourceUrl": "https://glownglee.com/collections/all",
-    "checkedAt": "2026-12-28T14:00:58.200Z",
+    "checkedAt": "2026-12-29T13:24:28.317Z",
     "source": "auto",
     "logo": "https://glownglee.com/cdn/shop/files/FAVICON.png?crop=center&height=32&v=1675232298&width=32"
   },
@@ -16524,6 +16563,21 @@
     "newArrival": true,
     "newArrivals": [
       {
+        "name": "Glamour Multi Finish Eyeshadow Palette",
+        "url": "https://kikocosmetics.pk/products/glamour-multi-finish-es-palette",
+        "image": "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM000000226002B_01.webp?v=1752044149",
+        "originalPrice": null,
+        "currentPrice": "Rs 9,810",
+        "discount": null,
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM000000226002B_01.webp?v=1752044149",
+          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM000000226002B_02.webp?v=1752044149",
+          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM000000226001B_01.webp?v=1752044150",
+          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM000000226001B_02.webp?v=1752044150",
+          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM000000226003B_01.webp?v=1752044150"
+        ]
+      },
+      {
         "name": "Glow Fusion Powder Highlighter",
         "url": "https://kikocosmetics.pk/products/glow-fusion-pwdr-hlghtr",
         "image": "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KM0010600600244_01.webp?v=1752044078",
@@ -16619,23 +16673,10 @@
           "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KS000000235001B_02.webp?v=1752043613",
           "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KS000000235001B_03.webp?v=1752043613"
         ]
-      },
-      {
-        "name": "Skin Trainer Cream",
-        "url": "https://kikocosmetics.pk/products/skin-trainer-cream",
-        "image": "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KS0200107500044_01.webp?v=1752043776",
-        "originalPrice": null,
-        "currentPrice": "Rs 15,750",
-        "discount": null,
-        "images": [
-          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KS0200107500044_01.webp?v=1752043776",
-          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KS0200107500044_02.webp?v=1752043776",
-          "https://cdn.shopify.com/s/files/1/0681/4302/2372/files/kiko_KS0200107500044_03.webp?v=1752043776"
-        ]
       }
     ],
     "newArrivalsSourceUrl": "https://kikocosmetics.pk/collections/new",
-    "checkedAt": "2026-12-28T14:01:01.484Z",
+    "checkedAt": "2026-12-29T13:24:30.435Z",
     "source": "auto",
     "logo": "https://kikocosmetics.pk/cdn/shop/files/fav_icon_4c79ff23-bf37-4eaa-b6f5-d595c90273d2_32x32.jpg?v=1672828235"
   },
@@ -16715,21 +16756,6 @@
         ]
       },
       {
-        "name": "Angel Eyes™ Eyeshadow Primer",
-        "url": "https://iloveluscious.com/products/angel-eyes-primer",
-        "image": "https://cdn.shopify.com/s/files/1/1164/2586/files/luscious-angel-eyes-eyeshadow-primer-hero-image.webp?v=1791791242",
-        "originalPrice": "Rs 1,695",
-        "currentPrice": "Rs 1,095",
-        "discount": "-35%",
-        "images": [
-          "https://cdn.shopify.com/s/files/1/1164/2586/files/luscious-angel-eyes-eyeshadow-primer-hero-image.webp?v=1791791242",
-          "https://cdn.shopify.com/s/files/1/1164/2586/files/Angel_eyes.png?v=1743767499",
-          "https://cdn.shopify.com/s/files/1/1164/2586/files/Angel-Eyes-Eyeshadow-Primer-Benefits-Card-Luscious-Cosmetics.webp?v=1770975974",
-          "https://cdn.shopify.com/s/files/1/1164/2586/files/Angel_Eye_Primer.webp?v=1770975974",
-          "https://cdn.shopify.com/s/files/1/1164/2586/files/Swatch.png?v=1770975974"
-        ]
-      },
-      {
         "name": "Angled Blush & Contour Brush",
         "url": "https://iloveluscious.com/products/soft-angle-contour-brush",
         "image": "https://cdn.shopify.com/s/files/1/1164/2586/files/Angled_Contour_Brush.png?v=1750006665",
@@ -16784,6 +16810,21 @@
           "https://cdn.shopify.com/s/files/1/1164/2586/files/luscious-blush-crush-cream-blush-shade-romance.webp?v=1797947656",
           "https://cdn.shopify.com/s/files/1/1164/2586/files/luscious-blush-crush-cream-blush-shade-passion.webp?v=1797947656",
           "https://cdn.shopify.com/s/files/1/1164/2586/files/luscious-blush-crush-cream-blush-shade-cherish.webp?v=1797947656"
+        ]
+      },
+      {
+        "name": "Breakout Rescue Acne Patches",
+        "url": "https://iloveluscious.com/products/freshlabs-breakout-rescue-acne-patches",
+        "image": "https://cdn.shopify.com/s/files/1/1164/2586/files/Breakout-Rescue-Acne-Patches-Freshlabs-Hero.png?v=1790793673",
+        "originalPrice": "Rs 1,175",
+        "currentPrice": "Rs 950",
+        "discount": "-19%",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/1164/2586/files/Breakout-Rescue-Acne-Patches-Freshlabs-Hero.png?v=1790793673",
+          "https://cdn.shopify.com/s/files/1/1164/2586/files/Breakout-Rescue-Acne-Patches-Freshlabs-benefits-card.png?v=1790793673",
+          "https://cdn.shopify.com/s/files/1/1164/2586/files/Breakout-Rescue-Acne-Patches-Freshlabs-ingredients-card.png?v=1790793673",
+          "https://cdn.shopify.com/s/files/1/1164/2586/files/Breakout-Rescue-Acne-Patches-Freshlabs-results-card.png?v=1790793673",
+          "https://cdn.shopify.com/s/files/1/1164/2586/files/Breakout-Rescue-Acne-Patches-Freshlabs-before-_-after.png?v=1790793673"
         ]
       }
     ],
@@ -16912,7 +16953,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://iloveluscious.com/collections/new-arrivals",
-    "checkedAt": "2026-12-28T14:01:03.699Z",
+    "checkedAt": "2026-12-29T13:24:32.327Z",
     "source": "auto",
     "logo": "https://iloveluscious.com/cdn/shop/files/Luscious_logo_White_e2bb3f89-6037-4945-acd0-2b569a461198.png?v=1741553023&width=500"
   },
@@ -17224,7 +17265,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.makeupcityshop.com/collections/new-arrival",
-    "checkedAt": "2026-12-28T14:01:06.070Z",
+    "checkedAt": "2026-12-29T13:24:34.306Z",
     "source": "auto",
     "logo": "https://www.makeupcityshop.com/cdn/shop/files/makeupcity-logo_f2f73b66-4f31-419c-a917-2c199575f2fd.png?v=1777111153&width=500"
   },
@@ -17307,19 +17348,19 @@
           "discount": "-10%"
         },
         {
-          "name": "ONLYAURA Coco Butter Lip Balm 12g",
-          "url": "https://www.rios.pk/products/onlyaura-coco-butter-lip-balm-12g",
-          "image": "https://cdn.shopify.com/s/files/1/0587/4797/7896/files/5_4058c16a-5a9e-4e80-a3b8-21fbe3522621.png?v=1781697887",
-          "originalPrice": "Rs 350",
-          "currentPrice": "Rs 280",
-          "discount": "-20%"
-        },
-        {
           "name": "Sweet Almond Liposoluble Wax 800ml",
           "url": "https://www.rios.pk/products/copy-of-rica-800ml-sweet-almond-liposoluble-wax",
           "image": "https://cdn.shopify.com/s/files/1/0587/4797/7896/files/SweetAlmondLiposolubleWax800ml.jpg?v=1797917270",
           "originalPrice": "Rs 4,440",
           "currentPrice": "Rs 3,996",
+          "discount": "-10%"
+        },
+        {
+          "name": "Sweet Almond Liposoluble Wax 400ml",
+          "url": "https://www.rios.pk/products/rica-400ml-sweet-almond-liposoluble-wax",
+          "image": "https://cdn.shopify.com/s/files/1/0587/4797/7896/files/RicaSweetAlmondLiposolubleWax400ml-Photoroom_08c4f5e4-a2f6-4d43-aa97-c7185e133756.jpg?v=1763008008",
+          "originalPrice": "Rs 2,460",
+          "currentPrice": "Rs 2,214",
           "discount": "-10%"
         }
       ],
@@ -17439,7 +17480,7 @@
       }
     ],
     "newArrivalsSourceUrl": "https://www.rios.pk/collections/new-arrival-2026",
-    "checkedAt": "2026-12-28T14:01:10.947Z",
+    "checkedAt": "2026-12-29T13:24:36.586Z",
     "source": "auto",
     "logo": "https://www.rios.pk/cdn/shop/files/RIOS_logo_1250x415_8f371aef-2af2-4bb1-bb78-8e1048561ffa.png?v=1789551150&width=951"
   },
@@ -17527,7 +17568,7 @@
     "newArrival": false,
     "newArrivals": [],
     "newArrivalsSourceUrl": "https://vegascosmetics.pk/collections/all",
-    "checkedAt": "2026-12-28T14:01:15.138Z",
+    "checkedAt": "2026-12-29T13:24:41.430Z",
     "source": "auto",
     "logo": "https://www.vegas.pk/imgs/theme/logo%20for%20web.png"
   },
